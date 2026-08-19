@@ -1,0 +1,17 @@
+{
+  "common": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "copyright": "Tất cả các quyền được bảo lưu.",
+    "toggleTheme": "Đổi Theme",
+    "currentTheme": "Theme hiện tại",
+    "language": "Ngôn ngữ",
+    "switchLanguage": "Chuyển ngôn ngữ"
+  },
+  "home": {
+    "welcome": "Chào mừng đến với Human Agri Global!",
+    "description": "Nền tảng nông nghiệp toàn cầu.",
+    "techStackTitle": "Tech Stack",
+    "structureTitle": "Cấu trúc thư mục"
+  }
+}
