@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 
 export const Footer = () => {
@@ -9,20 +10,20 @@ export const Footer = () => {
       <div className="grid grid-cols-1 md:grid-cols-12 px-6 md:px-[48px] max-w-[1280px] mx-auto gap-[32px]">
         {/* Brand & Info */}
         <div className="col-span-1 md:col-span-4 mb-8 md:mb-0">
-          <a className="text-[28px] font-black leading-tight text-[#00b14f] tracking-tight mb-4 block hover:opacity-90 transition-opacity" href="#">
+          <Link className="text-[28px] font-black leading-tight text-[#00b14f] tracking-tight mb-4 block hover:opacity-90 transition-opacity" to="/">
             {t('brand')}
-          </a>
+          </Link>
           <p className="text-[15px] text-slate-400 mb-8 max-w-xs leading-relaxed font-medium">
             {t('slogan')}
           </p>
           <div className="flex gap-3">
-            <a
+            <Link
               className="w-10 h-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center hover:bg-[#00b14f] hover:text-white transition-all shadow-sm"
-              href="#"
+              to="/"
               aria-label="Website"
             >
               <span className="material-symbols-outlined text-[20px]">language</span>
-            </a>
+            </Link>
             <a
               className="w-10 h-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center hover:bg-[#00b14f] hover:text-white transition-all shadow-sm"
               href="mailto:contact@humanagri.com"
@@ -40,24 +41,24 @@ export const Footer = () => {
           </h4>
           <ul className="flex flex-col gap-3.5">
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#about">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/about">
                 {t('about')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#capabilities">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/about#capabilities">
                 {t('capabilities')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#markets">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/markets">
                 {t('markets')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="/news">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/news">
                 {t('news')}
-              </a>
+              </Link>
             </li>
           </ul>
         </div>
@@ -69,24 +70,24 @@ export const Footer = () => {
           </h4>
           <ul className="flex flex-col gap-3.5">
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#products">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/products">
                 {t('products')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#contact">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/contact">
                 {t('contact')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/chinh-sach-bao-mat">
                 {t('privacyPolicy')}
-              </a>
+              </Link>
             </li>
             <li>
-              <a className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" href="#">
+              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/dieu-khoan">
                 {t('termsOfUse')}
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

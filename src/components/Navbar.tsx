@@ -14,6 +14,7 @@ export const Navbar = () => {
     { path: '/products', label: t('products') },
     { path: '/markets', label: t('markets') },
     { path: '/news', label: t('news') },
+    { path: '/contact', label: t('contact') },
   ]
 
   return (
@@ -42,6 +43,7 @@ export const Navbar = () => {
               (link.path === '/products' && (location.pathname === '/products' || location.pathname === '/san-pham')) ||
               (link.path === '/markets' && (location.pathname === '/markets' || location.pathname === '/thi-truong')) ||
               (link.path === '/news' && (location.pathname === '/news' || location.pathname === '/tin-tuc')) ||
+              (link.path === '/contact' && (location.pathname === '/contact' || location.pathname === '/lien-he')) ||
               (link.path === '/' && location.pathname === '/')
 
             if (link.path.startsWith('/#')) {
@@ -75,15 +77,15 @@ export const Navbar = () => {
         {/* Desktop Controls */}
         <div className="hidden md:flex items-center gap-[16px]">
           <LanguageSwitcher />
-          <a
-            href="#contact"
+          <Link
+            to="/lien-he"
             className="bg-[#00b14f] hover:bg-[#008a3e] text-white text-[13px] lg:text-[14px] font-black h-[44px] px-[22px] rounded-full shadow-lg shadow-[#00b14f]/25 hover:scale-105 transition-all duration-200 flex items-center justify-center gap-2"
           >
             <span>{t('contactCoop')}</span>
             <span className="w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center text-[10px]">
               →
             </span>
-          </a>
+          </Link>
         </div>
 
         {/* Mobile Menu Toggle Button */}
