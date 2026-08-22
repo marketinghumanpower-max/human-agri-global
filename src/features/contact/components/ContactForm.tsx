@@ -4,7 +4,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Send, CheckCircle2, Loader2 } from 'lucide-react'
-import type { InquiryType } from '../types'
+
 
 const contactSchema = z.object({
   fullName: z.string().min(2, 'Vui lòng nhập họ và tên của bạn'),
@@ -42,10 +42,10 @@ export const ContactForm = () => {
   }
 
   return (
-    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-emerald-950/5 relative overflow-hidden">
-      <div class="mb-8">
-        <h3 class="text-2xl sm:text-3xl font-serif font-bold text-gray-900 mb-2">Gửi yêu cầu tư vấn</h3>
-        <p class="text-gray-600 text-sm sm:text-base">
+    <div className="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-emerald-950/5 relative overflow-hidden">
+      <div className="mb-8">
+        <h3 className="text-2xl sm:text-3xl font-serif font-bold text-gray-900 mb-2">Gửi yêu cầu tư vấn</h3>
+        <p className="text-gray-600 text-sm sm:text-base">
           Điền thông tin bên dưới, chuyên viên tư vấn của Human Agri Global sẽ phản hồi bạn trong vòng 24 giờ làm việc.
         </p>
       </div>
@@ -57,18 +57,18 @@ export const ContactForm = () => {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.95 }}
-            class="py-12 px-6 text-center flex flex-col items-center justify-center bg-emerald-50 rounded-2xl border border-emerald-200"
+            className="py-12 px-6 text-center flex flex-col items-center justify-center bg-emerald-50 rounded-2xl border border-emerald-200"
           >
-            <div class="w-16 h-16 rounded-full bg-emerald-600 text-white flex items-center justify-center mb-4 shadow-lg">
-              <CheckCircle2 class="w-10 h-10" />
+            <div className="w-16 h-16 rounded-full bg-emerald-600 text-white flex items-center justify-center mb-4 shadow-lg">
+              <CheckCircle2 className="w-10 h-10" />
             </div>
-            <h4 class="text-2xl font-serif font-bold text-emerald-900 mb-2">Gửi lời nhắn thành công!</h4>
-            <p class="text-emerald-800 max-w-md mb-6 text-sm sm:text-base">
+            <h4 className="text-2xl font-serif font-bold text-emerald-900 mb-2">Gửi lời nhắn thành công!</h4>
+            <p className="text-emerald-800 max-w-md mb-6 text-sm sm:text-base">
               Cảm ơn bạn đã liên hệ. Đội ngũ Human Agri Global đã nhận được thông tin và sẽ phản hồi sớm nhất.
             </p>
             <button
               onClick={() => setIsSubmitted(false)}
-              class="px-6 py-2.5 bg-emerald-700 text-white rounded-full font-medium hover:bg-emerald-800 transition-colors shadow-md text-sm"
+              className="px-6 py-2.5 bg-emerald-700 text-white rounded-full font-medium hover:bg-emerald-800 transition-colors shadow-md text-sm"
             >
               Gửi yêu cầu khác
             </button>
@@ -80,83 +80,83 @@ export const ContactForm = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onSubmit={handleSubmit(onSubmit)}
-            class="space-y-6"
+            className="space-y-6"
           >
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Full Name */}
-              <div class="relative pt-4">
+              <div className="relative pt-4">
                 <input
                   type="text"
                   id="fullName"
                   placeholder=" "
                   {...register('fullName')}
-                  class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
+                  className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
                 />
                 <label
                   htmlFor="fullName"
-                  class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                  className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
                 >
                   Họ và tên *
                 </label>
                 {errors.fullName && (
-                  <p class="text-red-500 text-xs mt-1">{errors.fullName.message}</p>
+                  <p className="text-red-500 text-xs mt-1">{errors.fullName.message}</p>
                 )}
               </div>
 
               {/* Email */}
-              <div class="relative pt-4">
+              <div className="relative pt-4">
                 <input
                   type="email"
                   id="email"
                   placeholder=" "
                   {...register('email')}
-                  class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
+                  className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
                 />
                 <label
                   htmlFor="email"
-                  class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                  className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
                 >
                   Địa chỉ Email *
                 </label>
                 {errors.email && (
-                  <p class="text-red-500 text-xs mt-1">{errors.email.message}</p>
+                  <p className="text-red-500 text-xs mt-1">{errors.email.message}</p>
                 )}
               </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Phone */}
-              <div class="relative pt-4">
+              <div className="relative pt-4">
                 <input
                   type="tel"
                   id="phone"
                   placeholder=" "
                   {...register('phone')}
-                  class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
+                  className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
                 />
                 <label
                   htmlFor="phone"
-                  class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                  className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
                 >
                   Số điện thoại *
                 </label>
                 {errors.phone && (
-                  <p class="text-red-500 text-xs mt-1">{errors.phone.message}</p>
+                  <p className="text-red-500 text-xs mt-1">{errors.phone.message}</p>
                 )}
               </div>
 
               {/* Company */}
-              <div class="relative pt-4">
+              <div className="relative pt-4">
                 <input
                   type="text"
                   id="company"
                   placeholder=" "
                   {...register('company')}
-                  class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
+                  className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
                 />
                 <label
                   htmlFor="company"
-                  class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                  className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
                 >
                   Tên công ty / Tổ chức
                 </label>
@@ -164,13 +164,13 @@ export const ContactForm = () => {
             </div>
 
             {/* Inquiry Category Select */}
-            <div class="pt-2">
-              <label class="block text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
+            <div className="pt-2">
+              <label className="block text-xs font-bold uppercase tracking-wider text-emerald-800 mb-2">
                 Nhu cầu hợp tác *
               </label>
               <select
                 {...register('inquiryType')}
-                class="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-gray-900 font-medium focus:border-emerald-600 focus:bg-white focus:outline-none transition-all duration-200 text-sm"
+                className="w-full bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-gray-900 font-medium focus:border-emerald-600 focus:bg-white focus:outline-none transition-all duration-200 text-sm"
               >
                 <option value="export">Hợp tác Xuất khẩu Nông sản</option>
                 <option value="farm_partner">Đối tác Vùng trồng & Chuỗi cung ứng</option>
@@ -181,42 +181,42 @@ export const ContactForm = () => {
             </div>
 
             {/* Subject */}
-            <div class="relative pt-4">
+            <div className="relative pt-4">
               <input
                 type="text"
                 id="subject"
                 placeholder=" "
                 {...register('subject')}
-                class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
+                className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200"
               />
               <label
                 htmlFor="subject"
-                class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
               >
                 Tiêu đề / Chủ đề *
               </label>
               {errors.subject && (
-                <p class="text-red-500 text-xs mt-1">{errors.subject.message}</p>
+                <p className="text-red-500 text-xs mt-1">{errors.subject.message}</p>
               )}
             </div>
 
             {/* Message */}
-            <div class="relative pt-4">
+            <div className="relative pt-4">
               <textarea
                 id="message"
                 rows={4}
                 placeholder=" "
                 {...register('message')}
-                class="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200 resize-none"
+                className="peer w-full border-b border-gray-300 bg-transparent pb-2 pt-2 text-gray-900 focus:border-b-2 focus:border-emerald-700 focus:outline-none transition-colors duration-200 resize-none"
               />
               <label
                 htmlFor="message"
-                class="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
+                className="absolute left-0 top-0 text-sm font-medium text-gray-500 transition-all duration-200 peer-placeholder-shown:top-4 peer-placeholder-shown:text-base peer-placeholder-shown:text-gray-400 peer-focus:top-0 peer-focus:text-xs peer-focus:font-bold peer-focus:text-emerald-700 pointer-events-none"
               >
                 Nội dung chi tiết lời nhắn *
               </label>
               {errors.message && (
-                <p class="text-red-500 text-xs mt-1">{errors.message.message}</p>
+                <p className="text-red-500 text-xs mt-1">{errors.message.message}</p>
               )}
             </div>
 
@@ -224,17 +224,17 @@ export const ContactForm = () => {
             <button
               type="submit"
               disabled={isSubmitting}
-              class="w-full sm:w-auto px-8 py-3.5 bg-emerald-800 hover:bg-emerald-900 text-white rounded-full font-semibold text-sm transition-all duration-300 flex items-center justify-center space-x-2 shadow-lg shadow-emerald-900/20 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-75 disabled:cursor-not-allowed"
+              className="w-full sm:w-auto px-8 py-3.5 bg-emerald-800 hover:bg-emerald-900 text-white rounded-full font-semibold text-sm transition-all duration-300 flex items-center justify-center space-x-2 shadow-lg shadow-emerald-900/20 hover:scale-[1.02] active:scale-[0.98] disabled:opacity-75 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>
-                  <Loader2 class="w-5 h-5 animate-spin" />
+                  <Loader2 className="w-5 h-5 animate-spin" />
                   <span>Đang gửi thông tin...</span>
                 </>
               ) : (
                 <>
                   <span>GỬI LỜI NHẮN</span>
-                  <Send class="w-4 h-4 ml-1" />
+                  <Send className="w-4 h-4 ml-1" />
                 </>
               )}
             </button>

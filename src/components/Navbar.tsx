@@ -19,16 +19,16 @@ export const Navbar = () => {
 
   return (
     <nav
-      className="fixed top-0 w-full h-[80px] z-50 bg-white/95 backdrop-blur-md shadow-xs border-b border-slate-200/80"
+      className="fixed top-0 w-full h-[78px] z-50 bg-white/95 backdrop-blur-md shadow-xs border-b border-slate-200/80"
       id="main-nav"
     >
       <div className="flex justify-between items-center px-6 md:px-[48px] max-w-[1280px] mx-auto w-full h-full">
         {/* Brand */}
         <Link
           to="/"
-          className="flex items-center gap-2 text-[22px] md:text-[26px] font-black text-[#00b14f] hover:opacity-90 transition-opacity tracking-tight"
+          className="flex items-center gap-2 text-[20px] md:text-[23px] font-black text-[#00b14f] hover:opacity-90 transition-opacity tracking-tight"
         >
-          <span className="w-9 h-9 rounded-xl bg-gradient-to-tr from-[#00b14f] to-emerald-400 flex items-center justify-center text-white text-lg font-black shadow-md shadow-[#00b14f]/30">
+          <span className="w-8 h-8 rounded-xl bg-gradient-to-tr from-[#00b14f] to-emerald-400 flex items-center justify-center text-white text-base font-black shadow-md shadow-[#00b14f]/30">
             H
           </span>
           <span>{t('brand')}</span>
@@ -79,7 +79,7 @@ export const Navbar = () => {
           <LanguageSwitcher />
           <Link
             to="/lien-he"
-            className="bg-[#00b14f] hover:bg-[#008a3e] text-white text-[13px] lg:text-[14px] font-black h-[44px] px-[22px] rounded-full shadow-lg shadow-[#00b14f]/25 hover:scale-105 transition-all duration-200 flex items-center justify-center gap-2"
+            className="bg-[#00b14f] hover:bg-[#008a3e] text-white text-[13px] lg:text-[14px] font-extrabold h-[46px] px-[24px] rounded-full shadow-[0_8px_22px_rgba(15,169,88,0.16)] hover:translate-y-[-2px] transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
           >
             <span>{t('contactCoop')}</span>
             <span className="w-5 h-5 rounded-full bg-white/20 text-white flex items-center justify-center text-[10px]">

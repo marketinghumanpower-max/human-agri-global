@@ -46,11 +46,6 @@ export const Footer = () => {
               </Link>
             </li>
             <li>
-              <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/about#capabilities">
-                {t('capabilities')}
-              </Link>
-            </li>
-            <li>
               <Link className="text-[14px] font-medium text-slate-400 hover:text-[#00b14f] transition-colors" to="/markets">
                 {t('markets')}
               </Link>

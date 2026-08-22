@@ -25,8 +25,8 @@ export const ProductCatalogue: React.FC = () => {
       tag: 'Trái cây sấy dẻo',
       title: 'Xoài sấy dẻo',
       desc: 'Tuyển chọn từ những trái xoài tươi ngon nhất, sấy dẻo giữ được màu vàng ươm và hương thơm ngọt ngào tự nhiên.',
-      badgeText: 'ISO 22000 & HACCP',
-      modelType: 'coffee' as const,
+      badgeText: 'ISO 22000 · HACCP',
+      badgeType: 'certification' as const,
     },
     {
       id: 'durian-cashew',
@@ -35,8 +35,8 @@ export const ProductCatalogue: React.FC = () => {
       tag: t('home:catalogue.p2.tag'),
       title: t('home:catalogue.p2.title'),
       desc: t('home:catalogue.p2.desc'),
-      badgeText: 'W240 / W320 Premium',
-      modelType: 'cashew' as const,
+      badgeText: 'W240 · W320 Premium',
+      badgeType: 'grade' as const,
     },
     {
       id: 'soft-dried-passion-fruit',
@@ -45,8 +45,8 @@ export const ProductCatalogue: React.FC = () => {
       tag: t('home:catalogue.p3.tag'),
       title: t('home:catalogue.p3.title'),
       desc: t('home:catalogue.p3.desc'),
-      badgeText: 'High Essential Oil 500g/l',
-      modelType: 'spices' as const,
+      badgeText: 'High Essential Oil',
+      badgeType: 'specification' as const,
     },
   ]
 
@@ -62,32 +62,32 @@ export const ProductCatalogue: React.FC = () => {
   }
 
   return (
-    <section className="py-24 bg-gradient-to-b from-[#f8fafc] via-[#f1f5f9] to-[#e2e8f0] relative border-b border-slate-200/80" id="products">
+    <section className="py-[88px] bg-[#F4F7F3] relative border-b border-slate-200/60" id="products">
       <div className="max-w-[1280px] mx-auto px-6 md:px-[48px]">
         {/* Header Section */}
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
           <div>
             <div className="flex items-center gap-2 mb-3">
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black tracking-widest text-[#00b14f] bg-[#00b14f]/10 border border-[#00b14f]/30 uppercase shadow-xs">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest text-[#08794A] bg-[#0fa958]/10 border border-[#0fa958]/25 uppercase">
                 <Layers className="w-3.5 h-3.5" />
                 {t('home:catalogue.badge')}
               </span>
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#07101d] tracking-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-[42px] font-black text-[#07101d] tracking-tight leading-tight">
               {t('home:catalogue.title')}
             </h2>
           </div>
 
-          {/* Interactive Category Filter Pills */}
-          <div className="flex flex-wrap gap-2 bg-white/90 backdrop-blur-md p-1.5 rounded-2xl border border-slate-200 shadow-sm">
+          {/* Category Filter Pills */}
+          <div className="flex flex-wrap gap-2 bg-white/90 backdrop-blur-md p-1.5 rounded-2xl border border-slate-200/80 shadow-xs">
             {categories.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => setActiveTab(cat.id)}
-                className={`px-4 py-2 rounded-xl text-xs md:text-sm font-extrabold transition-all duration-300 cursor-pointer ${
+                className={`px-4 py-2 rounded-xl text-xs md:text-sm font-bold transition-all duration-200 cursor-pointer ${
                   activeTab === cat.id
-                    ? 'bg-[#00b14f] text-white shadow-md shadow-[#00b14f]/30'
-                    : 'text-slate-700 hover:text-[#00b14f] hover:bg-emerald-50'
+                    ? 'bg-[#0fa958] text-white shadow-sm'
+                    : 'text-slate-700 hover:text-[#08794A] hover:bg-emerald-50/60'
                 }`}
               >
                 {cat.label}
@@ -96,18 +96,18 @@ export const ProductCatalogue: React.FC = () => {
           </div>
         </div>
 
-        {/* 3D Product Showcase Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* Product Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
           <AnimatePresence mode="popLayout">
             {filteredProducts.map((p) => (
               <motion.div
                 key={p.id}
                 layout
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.9 }}
-                transition={{ duration: 0.4 }}
-                className="h-full"
+                exit={{ opacity: 0, scale: 0.95 }}
+                transition={{ duration: 0.3 }}
+                className="h-full flex"
               >
                 <Product3DCard
                   id={p.id}
@@ -116,48 +116,47 @@ export const ProductCatalogue: React.FC = () => {
                   title={p.title}
                   desc={p.desc}
                   badgeText={p.badgeText}
-                  modelType={p.modelType}
+                  badgeType={p.badgeType}
                   onContactClick={() => setSelectedProductTitle(p.title)}
                 />
               </motion.div>
             ))}
           </AnimatePresence>
         </div>
-
       </div>
 
-      {/* Interactive Quick B2B Quote Modal */}
+      {/* Quick B2B Quote Modal */}
       <AnimatePresence>
         {selectedProductTitle && (
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-md"
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm"
           >
             <motion.div
-              initial={{ scale: 0.9, y: 20 }}
+              initial={{ scale: 0.95, y: 15 }}
               animate={{ scale: 1, y: 0 }}
-              exit={{ scale: 0.9, y: 20 }}
-              className="bg-white w-full max-w-lg rounded-3xl p-8 shadow-2xl relative border border-emerald-900/10"
+              exit={{ scale: 0.95, y: 15 }}
+              className="bg-white w-full max-w-lg rounded-3xl p-8 shadow-2xl relative border border-slate-200"
             >
               <button
                 onClick={() => setSelectedProductTitle(null)}
-                className="absolute top-6 right-6 p-2 rounded-full hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors"
+                className="absolute top-6 right-6 p-2 rounded-full hover:bg-slate-100 text-slate-400 hover:text-slate-700 transition-colors cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
 
               {!isFormSubmitted ? (
                 <>
-                  <div className="flex items-center gap-2 text-emerald-700 text-xs font-bold uppercase tracking-wider mb-2">
-                    <Sparkles className="w-4 h-4" /> Báo Giá B2B Nhanh
+                  <div className="flex items-center gap-2 text-[#08794A] text-xs font-bold uppercase tracking-wider mb-2">
+                    <Sparkles className="w-4 h-4" /> Báo Giá B2B Xuất Khẩu
                   </div>
                   <h3 className="text-2xl font-bold text-slate-900 mb-2">
                     {selectedProductTitle}
                   </h3>
                   <p className="text-slate-600 text-sm mb-6">
-                    Điền thông tin để nhận hồ sơ năng lực & bảng giá xuất khẩu Container (FOB/CIF).
+                    Điền thông tin doanh nghiệp để nhận hồ sơ năng lực & bảng giá xuất khẩu Container (FOB/CIF).
                   </p>
 
                   <form onSubmit={handleSubmitQuote} className="space-y-4">
@@ -167,7 +166,7 @@ export const ProductCatalogue: React.FC = () => {
                         required
                         type="text"
                         placeholder="VD: Global Trade Inc."
-                        className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-sm"
+                        className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#0fa958] text-sm"
                       />
                     </div>
                     <div className="grid grid-cols-2 gap-4">
@@ -177,7 +176,7 @@ export const ProductCatalogue: React.FC = () => {
                           required
                           type="email"
                           placeholder="buyer@company.com"
-                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-sm"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#0fa958] text-sm"
                         />
                       </div>
                       <div>
@@ -186,21 +185,21 @@ export const ProductCatalogue: React.FC = () => {
                           required
                           type="text"
                           placeholder="VD: 20 Tấn / Tháng"
-                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-emerald-600 text-sm"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#0fa958] text-sm"
                         />
                       </div>
                     </div>
                     <button
                       type="submit"
-                      className="w-full bg-emerald-800 hover:bg-emerald-900 text-white font-bold py-4 rounded-xl shadow-lg transition-colors flex items-center justify-center gap-2 text-sm mt-6"
+                      className="w-full bg-[#0fa958] hover:bg-[#078f4b] text-white font-bold py-3.5 rounded-xl shadow-md transition-colors flex items-center justify-center gap-2 text-sm mt-6 cursor-pointer"
                     >
-                      <Send className="w-4 h-4" /> Gửi Yêu Cầu Báo Giá 3D Specification
+                      <Send className="w-4 h-4" /> Gửi Yêu Cầu Báo Giá
                     </button>
                   </form>
                 </>
               ) : (
                 <div className="py-8 text-center flex flex-col items-center justify-center">
-                  <CheckCircle className="w-16 h-16 text-emerald-500 mb-4 animate-bounce" />
+                  <CheckCircle className="w-14 h-14 text-[#0fa958] mb-4" />
                   <h3 className="text-2xl font-bold text-slate-900 mb-2">Gửi Yêu Cầu Thành Công!</h3>
                   <p className="text-slate-600 text-sm">
                     Đội ngũ xuất khẩu Human Agri Global sẽ phản hồi bảng giá CIF/FOB chi tiết trong vòng 24 giờ.

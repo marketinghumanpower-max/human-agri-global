@@ -1,124 +1,100 @@
-import React, { useEffect, useRef } from 'react'
+import React from 'react'
 import { useTranslation } from 'react-i18next'
 import { motion } from 'framer-motion'
-import * as THREE from 'three'
-import { Sparkles, Layers } from 'lucide-react'
+import { Layers } from 'lucide-react'
+
+// Subtle agricultural CSS particles — far fewer, non-random positions
+const PARTICLES = [
+  { top: '12%', left: '8%' },
+  { top: '28%', left: '72%' },
+  { top: '55%', left: '18%' },
+  { top: '70%', left: '85%' },
+  { top: '80%', left: '42%' },
+  { top: '18%', left: '55%' },
+  { top: '65%', left: '62%' },
+  { top: '40%', left: '90%' },
+  { top: '90%', left: '15%' },
+  { top: '35%', left: '30%' },
+]
+
+// Minimal SVG botanical illustration — rice stalk outline
+const BotanicalRiceStalk = () => (
+  <svg
+    viewBox="0 0 120 260"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+    style={{
+      position: 'absolute',
+      right: '5%',
+      top: '24%',
+      width: 'clamp(80px, 10vw, 130px)',
+      opacity: 0.06,
+      pointerEvents: 'none',
+      zIndex: 0,
+    }}
+  >
+    {/* Main stalk */}
+    <path
+      d="M60 250 Q58 180 60 120 Q62 60 60 10"
+      stroke="#2E7D32"
+      strokeWidth="2.5"
+      strokeLinecap="round"
+    />
+    {/* Grain clusters — left side */}
+    <ellipse cx="44" cy="50" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(-20 44 50)" />
+    <path d="M60 50 Q52 46 44 50" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    <ellipse cx="38" cy="75" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(-25 38 75)" />
+    <path d="M60 72 Q48 68 38 75" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    <ellipse cx="35" cy="100" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(-28 35 100)" />
+    <path d="M60 98 Q46 94 35 100" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    {/* Grain clusters — right side */}
+    <ellipse cx="76" cy="60" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(20 76 60)" />
+    <path d="M60 58 Q68 54 76 60" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    <ellipse cx="82" cy="85" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(25 82 85)" />
+    <path d="M60 82 Q72 78 82 85" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    <ellipse cx="85" cy="110" rx="6" ry="12" stroke="#2E7D32" strokeWidth="1.5" transform="rotate(28 85 110)" />
+    <path d="M60 108 Q74 104 85 110" stroke="#2E7D32" strokeWidth="1.5" strokeLinecap="round" />
+
+    {/* Leaf sweeps */}
+    <path d="M60 145 Q45 135 30 145 Q45 148 60 145" stroke="#2E7D32" strokeWidth="1.5" fill="none" strokeLinecap="round" />
+    <path d="M60 165 Q78 155 92 163 Q78 168 60 165" stroke="#2E7D32" strokeWidth="1.5" fill="none" strokeLinecap="round" />
+    <path d="M60 195 Q44 185 28 192 Q44 198 60 195" stroke="#2E7D32" strokeWidth="1.5" fill="none" strokeLinecap="round" />
+  </svg>
+)
 
 export const ProductsHero: React.FC = () => {
   const { t } = useTranslation()
-  const canvasRef = useRef<HTMLDivElement>(null)
-
-  useEffect(() => {
-    const container = canvasRef.current
-    if (!container) return
-
-    const width = container.clientWidth || window.innerWidth
-    const height = container.clientHeight || 320
-
-    const scene = new THREE.Scene()
-    const camera = new THREE.PerspectiveCamera(50, width / height, 0.1, 1000)
-    camera.position.z = 120
-
-    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true })
-    renderer.setSize(width, height)
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
-    container.appendChild(renderer.domElement)
-
-    // Floating 3D Geometric Meshes
-    const group = new THREE.Group()
-
-    const icoGeo = new THREE.IcosahedronGeometry(12, 1)
-    const icoMat = new THREE.MeshStandardMaterial({
-      color: 0x2e7d32,
-      roughness: 0.3,
-      metalness: 0.7,
-      wireframe: true,
-      transparent: true,
-      opacity: 0.3,
-    })
-    const icoMesh = new THREE.Mesh(icoGeo, icoMat)
-    icoMesh.position.set(160, 20, -30)
-    group.add(icoMesh)
-
-    const torusGeo = new THREE.TorusKnotGeometry(10, 3, 64, 16)
-    const torusMat = new THREE.MeshStandardMaterial({
-      color: 0xb8860b,
-      roughness: 0.2,
-      metalness: 0.8,
-      transparent: true,
-      opacity: 0.4,
-    })
-    const torusMesh = new THREE.Mesh(torusGeo, torusMat)
-    torusMesh.position.set(-160, -10, -20)
-    group.add(torusMesh)
-
-    // Floating Emerald & Gold Particles
-    const count = 70
-    const particleGeo = new THREE.BufferGeometry()
-    const positions = new Float32Array(count * 3)
-
-    for (let i = 0; i < count; i++) {
-      positions[i * 3] = (Math.random() - 0.5) * 400
-      positions[i * 3 + 1] = (Math.random() - 0.5) * 200
-      positions[i * 3 + 2] = (Math.random() - 0.5) * 150
-    }
-
-    particleGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3))
-    const particleMat = new THREE.PointsMaterial({
-      color: 0x88d982,
-      size: 3,
-      transparent: true,
-      opacity: 0.5,
-    })
-    const particles = new THREE.Points(particleGeo, particleMat)
-    group.add(particles)
-
-    scene.add(group)
-
-    // Lighting
-    const ambientLight = new THREE.AmbientLight(0xffffff, 1.2)
-    scene.add(ambientLight)
-
-    const pointLight = new THREE.PointLight(0xa3f69c, 2.5, 300)
-    pointLight.position.set(50, 50, 100)
-    scene.add(pointLight)
-
-    let animId: number
-    const animate = () => {
-      animId = requestAnimationFrame(animate)
-      group.rotation.y += 0.0015
-      group.rotation.x += 0.0008
-      icoMesh.rotation.x += 0.01
-      torusMesh.rotation.y += 0.012
-      renderer.render(scene, camera)
-    }
-    animate()
-
-    const handleResize = () => {
-      if (!container) return
-      const w = container.clientWidth
-      const h = container.clientHeight
-      camera.aspect = w / h
-      camera.updateProjectionMatrix()
-      renderer.setSize(w, h)
-    }
-
-    window.addEventListener('resize', handleResize)
-
-    return () => {
-      cancelAnimationFrame(animId)
-      window.removeEventListener('resize', handleResize)
-      if (container.contains(renderer.domElement)) {
-        container.removeChild(renderer.domElement)
-      }
-      renderer.dispose()
-    }
-  }, [])
 
   return (
     <section className="relative max-w-[1280px] mx-auto px-6 md:px-[48px] pt-16 pb-10 md:pt-24 md:pb-14 overflow-hidden">
-      {/* 3D Ambient Canvas Background */}
-      <div ref={canvasRef} className="absolute inset-0 pointer-events-none z-0 opacity-70" />
+      {/* Subtle green dot particles — reduced by ~65%, contained positions */}
+      {PARTICLES.map((pos, i) => (
+        <span
+          key={i}
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            top: pos.top,
+            left: pos.left,
+            width: 4,
+            height: 4,
+            borderRadius: '50%',
+            backgroundColor: '#2E7D32',
+            opacity: 0.07,
+            pointerEvents: 'none',
+            zIndex: 0,
+          }}
+        />
+      ))}
+
+      {/* Optional: single subtle botanical illustration — far right, background only */}
+      <BotanicalRiceStalk />
 
       <div className="relative z-10 max-w-3xl">
         <motion.div
@@ -128,8 +104,7 @@ export const ProductsHero: React.FC = () => {
           className="mb-4 inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest text-[#2E7D32] bg-[#2E7D32]/10 border border-[#2E7D32]/25 shadow-xs backdrop-blur-xs"
         >
           <Layers className="w-3.5 h-3.5" />
-          <span>B2B Catalogue 3D Interactive</span>
-          <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+          <span>Danh mục nông sản B2B</span>
         </motion.div>
 
         <motion.h1

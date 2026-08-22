@@ -43,7 +43,7 @@ export const SupplyChainSection: React.FC = () => {
   ]
 
   return (
-    <section className="py-24 bg-gradient-to-b from-[#e2e8f0] via-[#f1f5f9] to-[#f8fafc] relative" id="capabilities">
+    <section className="py-[88px] bg-gradient-to-b from-[#f4f7f3] via-[#eef3ee] to-[#f8faf8] relative" id="capabilities">
       <div className="max-w-[1280px] mx-auto px-6 md:px-[48px]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Left Interactive Image & Dynamic Spec Overlay */}

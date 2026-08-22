@@ -91,8 +91,8 @@ export const NewsPage: React.FC = () => {
       />
 
       {/* 2. Main Page Layout (8 cols Main News + 4 cols Rich Sidebar) */}
-      <main className="max-w-[1280px] mx-auto px-6 md:px-12 lg:px-16 pt-12 pb-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <main className="max-w-[1280px] mx-auto px-6 md:px-12 lg:px-16 pt-10 pb-[96px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-[40px]">
           {/* Main Content (8 cols) */}
           <div className="lg:col-span-8">
             {/* Featured Article Story */}
