@@ -1,17 +1,198 @@
 {
   "common": {
+    "brand": "Human Agri Global",
     "home": "Home",
     "about": "About",
-    "copyright": "All rights reserved.",
-    "toggleTheme": "Toggle Theme",
-    "currentTheme": "Current Theme",
-    "language": "Language",
-    "switchLanguage": "Switch language"
+    "products": "Products",
+    "capabilities": "Capabilities",
+    "markets": "Markets",
+    "news": "News",
+    "contact": "Contact",
+    "contactCoop": "Partner With Us",
+    "requestConsult": "Request Consultation",
+    "learnMore": "Learn More",
+    "contactAction": "Inquire",
+    "viewAllCategories": "View All Categories",
+    "exploreCapabilities": "Explore Capabilities",
+    "qualityVerified": "Verified Quality",
+    "qualityStandard": "Processes certified to ISO 22000 & HACCP standards.",
+    "company": "Company",
+    "links": "Quick Links",
+    "office": "Office",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "address": "Ho Chi Minh City, Vietnam",
+    "slogan": "Building sustainable value for the global agricultural supply chain.",
+    "globalStandard": "Global Standard",
+    "copyright": "All rights reserved."
   },
   "home": {
-    "welcome": "Welcome to Human Agri Global!",
-    "description": "A global agriculture platform.",
-    "techStackTitle": "Tech Stack",
-    "structureTitle": "Folder Structure"
+    "badge": "Human Agri Global",
+    "heroTitle": "Vietnamese Produce, Connecting Global Markets.",
+    "heroDesc": "Leading B2B agricultural export platform, connecting sustainable raw material supply with global partners through transparent, internationally compliant supply chains.",
+    "trust": {
+      "marketsCount": "12+",
+      "marketsLabel": "Export Markets",
+      "productsCount": "45+",
+      "productsLabel": "Product Categories",
+      "partnersCount": "B2B",
+      "partnersLabel": "Strategic Partners",
+      "qualityCount": "Global",
+      "qualityLabel": "Quality Standards"
+    },
+    "about": {
+      "title": "From Vietnam's Raw Material Regions to the Global Supply Chain.",
+      "desc": "We establish the highest standards in selecting and distributing agricultural products. By applying advanced supply chain management technologies, Human Agri Global is committed to transparency, consistent quality, and absolute traceability for every shipment."
+    },
+    "catalogue": {
+      "badge": "Catalogue",
+      "title": "Export Products",
+      "p1": {
+        "tag": "Raw Produce",
+        "title": "Green Coffee Beans",
+        "desc": "Robusta & Arabica complying with EU/US export standards."
+      },
+      "p2": {
+        "tag": "Nutritional Nuts",
+        "title": "Premium Cashew Kernels",
+        "desc": "Grades W240, W320, meeting international food safety standards."
+      },
+      "p3": {
+        "tag": "Spices & Herbs",
+        "title": "Black Pepper & Star Anise",
+        "desc": "Natural origin, high essential oil content, closed-loop processing."
+      }
+    },
+    "supplyChain": {
+      "badge": "Operations",
+      "title": "Integrated Supply Chain.",
+      "step1": {
+        "num": "01",
+        "title": "Raw Material Regions",
+        "desc": "Direct partnership with co-operatives, ensuring sustainable farming from source."
+      },
+      "step2": {
+        "num": "02",
+        "title": "Harvest & Primary Processing",
+        "desc": "Applying modern post-harvest treatment to preserve nutrients and appearance."
+      },
+      "step3": {
+        "num": "03",
+        "title": "Quality Inspection",
+        "desc": "Independent verification via accredited labs prior to export packaging."
+      },
+      "step4": {
+        "num": "04",
+        "title": "Global Logistics",
+        "desc": "Optimized sea/air freight journeys ensuring on-time delivery commitments."
+      }
+    }
+  },
+  "aboutPage": {
+    "badge": "ABOUT US",
+    "title": "About Human Agri Global",
+    "heroSubtitle": "Connecting Vietnamese agricultural value to the global market.",
+    "intro": {
+      "title": "Rooted in Reverence for Mother Earth",
+      "p1": "We began our journey with a simple yet passionate belief: agriculture is not merely extraction, but companionship and nurturing. From dry lands, we nurture life.",
+      "p2": "Reverence for nature's core values has guided Human Agri Global step-by-step to become a bridge bringing local agricultural excellence to the world, while offering sustainable value for silent farming communities."
+    },
+    "visionMission": {
+      "visionNum": "01",
+      "visionBadge": "Vision",
+      "visionTitle": "To Become a Symbol of Sustainable Agriculture",
+      "visionDesc": "Shaping a global agricultural ecosystem where economic development walks hand-in-hand with environmental protection, ensuring long-term prosperity for communities.",
+      "missionNum": "02",
+      "missionBadge": "Mission",
+      "missionTitle": "Elevating the Value of Indigenous Produce",
+      "missionDesc": "Applying modern wisdom to traditional farming, directly connecting pure raw materials with global markets while upholding transparency and fairness."
+    },
+    "coreValues": {
+      "badge": "CORE VALUES",
+      "title": "Our Core Values",
+      "v1": {
+        "num": "01",
+        "title": "People",
+        "desc": "Placing people at the center of every activity. Respecting farmers, honoring consumer health, and valuing partners."
+      },
+      "v2": {
+        "num": "02",
+        "title": "Agriculture",
+        "desc": "Farming in harmony with nature. Refusing to compromise the environment for short-term gains. Every harvest is a tribute to Earth."
+      },
+      "v3": {
+        "num": "03",
+        "title": "Global",
+        "desc": "Forward thinking with international standards. Delivering indigenous excellence to conquer strict global markets with uncompromised quality."
+      },
+      "v4": {
+        "num": "04",
+        "title": "Transparency",
+        "desc": "Clear in every process, absolute quality commitment from farm to table, building firm trust with all stakeholders."
+      }
+    },
+    "capabilities": {
+      "badge": "CAPABILITIES",
+      "title": "A Solid Foundation for Sustainable Growth.",
+      "c1": {
+        "title": "Raw Material Sourcing",
+        "desc": "Standardized farming zones, ensuring stable output and consistent product quality."
+      },
+      "c2": {
+        "title": "Quality Control",
+        "desc": "Strict quality management systems meeting the most stringent international standards."
+      },
+      "c3": {
+        "title": "Supply Chain",
+        "desc": "Optimized logistics and modern warehousing ensuring swift and safe transit."
+      },
+      "c4": {
+        "title": "Market Connection",
+        "desc": "Extensive partner networks with deep understanding of diverse global market demands."
+      }
+    }
+  },
+  "productsPage": {
+    "title": "Products",
+    "lead": "Vietnamese agricultural catalogue for domestic and international markets. Discover the perfect fusion of modern processing technologies and premium natural raw materials.",
+    "searchPlaceholder": "Search products...",
+    "viewDetails": "View Details",
+    "loadMore": "Load More Products",
+    "noProductsFound": "No matching products found.",
+    "filter": {
+      "all": "All",
+      "freezeDried": "Freeze-Dried",
+      "softDried": "Soft-Dried",
+      "fruitNuts": "Fruits & Nuts"
+    },
+    "cta": {
+      "title": "Looking for the right product?",
+      "desc": "Connect with Human Agri Global regarding product demands, supply chain availability, and partnership opportunities.",
+      "button": "Contact Us"
+    },
+    "detail": {
+      "breadcrumbHome": "Home",
+      "breadcrumbProducts": "Products",
+      "ingredients": "Ingredients",
+      "technology": "Processing Tech",
+      "contactProduct": "Inquire About Product",
+      "originBadge": "Raw Material Source",
+      "overviewTitle": "Product Overview",
+      "specsBadge": "Details",
+      "specsTitle": "Technical Specifications",
+      "productSpec": "Product Specifications",
+      "nutritionSpec": "Nutritional Value (per 100g)",
+      "color": "Color",
+      "flavor": "Flavor",
+      "moisture": "Moisture",
+      "packaging": "Packaging",
+      "calories": "Energy",
+      "carbs": "Carbohydrates",
+      "vitaminC": "Vitamin C",
+      "fiber": "Dietary Fiber",
+      "b2bTitle": "Interested in Our Products?",
+      "b2bDesc": "Get in touch with our expert team for detailed pricing, distribution policies, and sample testing for B2B partners.",
+      "b2bButton": "Request B2B Quote"
+    }
   }
 }

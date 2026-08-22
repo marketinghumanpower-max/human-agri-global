@@ -9,22 +9,30 @@ export const LanguageSwitcher = ({ className }: LanguageSwitcherProps) => {
   const { i18n } = useTranslation()
 
   const currentLang = i18n.language.startsWith('vi') ? 'vi' : 'en'
-  const nextLang = currentLang === 'vi' ? 'en' : 'vi'
 
-  const handleToggle = () => {
+  const toggleLanguage = () => {
+    const nextLang = currentLang === 'vi' ? 'en' : 'vi'
     i18n.changeLanguage(nextLang)
   }
 
   return (
     <button
       type="button"
-      onClick={handleToggle}
+      onClick={toggleLanguage}
       className={cn(
-        'px-3 py-1 text-xs font-semibold rounded-md border border-slate-300 hover:bg-slate-100 text-slate-700 transition-colors cursor-pointer',
+        'text-[14px] font-semibold text-on-surface-variant hover:text-primary transition-colors cursor-pointer flex items-center gap-1.5 px-3 py-1.5 rounded-md hover:bg-surface-container-high/60',
         className,
       )}
+      title="Switch Language"
     >
-      {currentLang === 'vi' ? 'EN' : 'VI'}
+      <span className={currentLang === 'vi' ? 'text-primary font-bold' : 'text-on-surface-variant/60'}>
+        VI
+      </span>
+      <span className="text-on-surface-variant/40">/</span>
+      <span className={currentLang === 'en' ? 'text-primary font-bold' : 'text-on-surface-variant/60'}>
+        EN
+      </span>
     </button>
   )
 }
+

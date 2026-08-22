@@ -1,17 +1,198 @@
 {
   "common": {
+    "brand": "Human Agri Global",
     "home": "Trang chủ",
     "about": "Giới thiệu",
-    "copyright": "Tất cả các quyền được bảo lưu.",
-    "toggleTheme": "Đổi Theme",
-    "currentTheme": "Theme hiện tại",
-    "language": "Ngôn ngữ",
-    "switchLanguage": "Chuyển ngôn ngữ"
+    "products": "Sản phẩm",
+    "capabilities": "Năng lực",
+    "markets": "Thị trường",
+    "news": "Tin tức",
+    "contact": "Liên hệ",
+    "contactCoop": "Liên hệ hợp tác",
+    "requestConsult": "Yêu cầu tư vấn",
+    "learnMore": "Tìm hiểu thêm",
+    "contactAction": "Liên hệ",
+    "viewAllCategories": "Xem tất cả danh mục",
+    "exploreCapabilities": "Khám phá năng lực",
+    "qualityVerified": "Chất lượng kiểm chứng",
+    "qualityStandard": "Quy trình đạt chuẩn ISO 22000 & HACCP.",
+    "company": "Công ty",
+    "links": "Liên kết",
+    "office": "Văn phòng",
+    "privacyPolicy": "Chính sách bảo mật",
+    "termsOfUse": "Điều khoản sử dụng",
+    "address": "TP. Hồ Chí Minh, Việt Nam",
+    "slogan": "Kiến tạo giá trị bền vững cho chuỗi cung ứng nông sản toàn cầu.",
+    "globalStandard": "Global Standard",
+    "copyright": "All rights reserved."
   },
   "home": {
-    "welcome": "Chào mừng đến với Human Agri Global!",
-    "description": "Nền tảng nông nghiệp toàn cầu.",
-    "techStackTitle": "Tech Stack",
-    "structureTitle": "Cấu trúc thư mục"
+    "badge": "Human Agri Global",
+    "heroTitle": "Nông sản Việt, kết nối thị trường toàn cầu.",
+    "heroDesc": "Nền tảng xuất khẩu nông sản B2B hàng đầu, kết nối nguồn cung nguyên liệu bền vững với các đối tác toàn cầu thông qua chuỗi cung ứng minh bạch và đạt chuẩn quốc tế.",
+    "trust": {
+      "marketsCount": "12+",
+      "marketsLabel": "Thị trường xuất khẩu",
+      "productsCount": "45+",
+      "productsLabel": "Danh mục sản phẩm",
+      "partnersCount": "B2B",
+      "partnersLabel": "Đối tác chiến lược",
+      "qualityCount": "Global",
+      "qualityLabel": "Tiêu chuẩn chất lượng"
+    },
+    "about": {
+      "title": "Từ vùng nguyên liệu Việt Nam đến chuỗi cung ứng toàn cầu.",
+      "desc": "Chúng tôi thiết lập các tiêu chuẩn khắt khe nhất trong việc tuyển chọn và phân phối nông sản. Bằng việc ứng dụng công nghệ quản lý chuỗi cung ứng tiên tiến, Human Agri Global cam kết mang lại sự minh bạch, chất lượng đồng đều và khả năng truy xuất nguồn gốc tuyệt đối cho mọi lô hàng."
+    },
+    "catalogue": {
+      "badge": "Danh mục",
+      "title": "Sản phẩm xuất khẩu",
+      "p1": {
+        "tag": "Nông sản thô",
+        "title": "Cà phê nhân xanh",
+        "desc": "Robusta & Arabica tiêu chuẩn xuất khẩu EU/US."
+      },
+      "p2": {
+        "tag": "Hạt dinh dưỡng",
+        "title": "Hạt điều nhân cao cấp",
+        "desc": "Phân loại W240, W320, đạt chuẩn vệ sinh an toàn thực phẩm quốc tế."
+      },
+      "p3": {
+        "tag": "Gia vị & Thảo mộc",
+        "title": "Tiêu đen & Quế hồi",
+        "desc": "Nguồn gốc tự nhiên, hàm lượng tinh dầu cao, chế biến khép kín."
+      }
+    },
+    "supplyChain": {
+      "badge": "Vận hành",
+      "title": "Chuỗi cung ứng tích hợp.",
+      "step1": {
+        "num": "01",
+        "title": "Vùng nguyên liệu",
+        "desc": "Hợp tác trực tiếp với các hợp tác xã, đảm bảo tiêu chuẩn canh tác bền vững từ gốc."
+      },
+      "step2": {
+        "num": "02",
+        "title": "Thu hoạch & Sơ chế",
+        "desc": "Ứng dụng công nghệ xử lý sau thu hoạch hiện đại để bảo toàn dưỡng chất và hình thức."
+      },
+      "step3": {
+        "num": "03",
+        "title": "Kiểm định chất lượng",
+        "desc": "Kiểm tra độc lập qua các phòng lab uy tín trước khi đóng gói xuất khẩu."
+      },
+      "step4": {
+        "num": "04",
+        "title": "Logistics toàn cầu",
+        "desc": "Tối ưu hóa hành trình vận chuyển đường biển/hàng không, đảm bảo thời gian giao hàng."
+      }
+    }
+  },
+  "aboutPage": {
+    "badge": "VỀ CHÚNG TÔI",
+    "title": "Về Human Agri Global",
+    "heroSubtitle": "Kết nối giá trị nông nghiệp Việt với thị trường toàn cầu.",
+    "intro": {
+      "title": "Khởi nguồn từ lòng tôn kính đất mẹ",
+      "p1": "Chúng tôi bắt đầu hành trình của mình với một niềm tin đơn giản nhưng mãnh liệt: nông nghiệp không chỉ là khai thác, mà là sự đồng hành và nuôi dưỡng. Từ những mảnh đất cằn cỗi, chúng tôi tìm thấy sự sống.",
+      "p2": "Sự trân trọng những giá trị cốt lõi của tự nhiên đã dẫn dắt Human Agri Global từng bước trở thành cầu nối mang tinh hoa nông nghiệp vươn ra thế giới, đồng thời mang lại giá trị bền vững cho những người nông dân thầm lặng."
+    },
+    "visionMission": {
+      "visionNum": "01",
+      "visionBadge": "Tầm nhìn",
+      "visionTitle": "Trở thành biểu tượng của nông nghiệp bền vững",
+      "visionDesc": "Định hình một hệ sinh thái nông nghiệp toàn cầu nơi sự phát triển kinh tế song hành cùng việc bảo vệ môi trường tự nhiên, mang lại sự thịnh vượng lâu dài cho cộng đồng.",
+      "missionNum": "02",
+      "missionBadge": "Sứ mệnh",
+      "missionTitle": "Nâng tầm giá trị nông sản bản địa",
+      "missionDesc": "Ứng dụng tri thức hiện đại vào canh tác truyền thống, kết nối trực tiếp nguồn nguyên liệu tinh khiết với thị trường toàn cầu, đảm bảo tính minh bạch và công bằng."
+    },
+    "coreValues": {
+      "badge": "CỐT LÕI",
+      "title": "Giá trị cốt lõi",
+      "v1": {
+        "num": "01",
+        "title": "Con người",
+        "desc": "Đặt con người làm trung tâm của mọi hoạt động. Tôn trọng người nông dân, nâng niu sức khỏe người tiêu dùng và trân trọng đối tác."
+      },
+      "v2": {
+        "num": "02",
+        "title": "Nông nghiệp",
+        "desc": "Canh tác hài hòa với thiên nhiên. Từ chối đánh đổi môi trường lấy lợi ích ngắn hạn. Mỗi vụ mùa là một lời tri ân gửi đến đất mẹ."
+      },
+      "v3": {
+        "num": "03",
+        "title": "Toàn cầu",
+        "desc": "Tư duy vươn xa, tiêu chuẩn quốc tế. Mang những tinh hoa bản địa chinh phục những thị trường khắt khe nhất thế giới bằng chất lượng tuyệt đối."
+      },
+      "v4": {
+        "num": "04",
+        "title": "Minh bạch",
+        "desc": "Rõ ràng trong từng quy trình, cam kết chất lượng tuyệt đối từ nông trại đến bàn ăn, xây dựng niềm tin vững chắc với mọi đối tác."
+      }
+    },
+    "capabilities": {
+      "badge": "NĂNG LỰC",
+      "title": "Nền tảng vững chắc cho sự phát triển.",
+      "c1": {
+        "title": "Nguồn nguyên liệu",
+        "desc": "Vùng trồng chuẩn hóa, đảm bảo sản lượng ổn định và chất lượng đồng đều."
+      },
+      "c2": {
+        "title": "Kiểm soát chất lượng",
+        "desc": "Hệ thống quản lý chất lượng nghiêm ngặt đạt các tiêu chuẩn quốc tế khắt khe nhất."
+      },
+      "c3": {
+        "title": "Chuỗi cung ứng",
+        "desc": "Logistics tối ưu, kho bãi hiện đại, đảm bảo hàng hóa lưu thông nhanh chóng và an toàn."
+      },
+      "c4": {
+        "title": "Kết nối thị trường",
+        "desc": "Mạng lưới đối tác rộng lớn, am hiểu sâu sắc nhu cầu đa dạng của từng thị trường quốc tế."
+      }
+    }
+  },
+  "productsPage": {
+    "title": "Sản phẩm",
+    "lead": "Danh mục nông sản Việt Nam dành cho thị trường trong nước và quốc tế. Khám phá sự kết hợp hoàn hảo giữa kỹ thuật chế biến hiện đại và nguồn nguyên liệu tự nhiên cao cấp.",
+    "searchPlaceholder": "Tìm kiếm sản phẩm...",
+    "viewDetails": "Xem chi tiết",
+    "loadMore": "Tải thêm sản phẩm",
+    "noProductsFound": "Không tìm thấy sản phẩm phù hợp.",
+    "filter": {
+      "all": "Tất cả",
+      "freezeDried": "Sấy thăng hoa",
+      "softDried": "Sấy dẻo",
+      "fruitNuts": "Trái cây & hạt"
+    },
+    "cta": {
+      "title": "Bạn đang tìm sản phẩm phù hợp?",
+      "desc": "Trao đổi cùng Human Agri Global về nhu cầu sản phẩm, nguồn cung và cơ hội hợp tác.",
+      "button": "Liên hệ với chúng tôi"
+    },
+    "detail": {
+      "breadcrumbHome": "Trang chủ",
+      "breadcrumbProducts": "Sản phẩm",
+      "ingredients": "Thành phần",
+      "technology": "Công nghệ chế biến",
+      "contactProduct": "Liên hệ về sản phẩm",
+      "originBadge": "Nguồn gốc nguyên liệu",
+      "overviewTitle": "Tổng quan sản phẩm",
+      "specsBadge": "Chi tiết",
+      "specsTitle": "Thông tin kỹ thuật",
+      "productSpec": "Quy cách sản phẩm",
+      "nutritionSpec": "Giá trị dinh dưỡng (100g)",
+      "color": "Màu sắc",
+      "flavor": "Hương vị",
+      "moisture": "Độ ẩm",
+      "packaging": "Đóng gói",
+      "calories": "Năng lượng",
+      "carbs": "Carbohydrate",
+      "vitaminC": "Vitamin C",
+      "fiber": "Chất xơ",
+      "b2bTitle": "Quan tâm đến sản phẩm của chúng tôi?",
+      "b2bDesc": "Liên hệ ngay với đội ngũ tư vấn để nhận báo giá chi tiết, chính sách phân phối và mẫu thử nghiệm cho đối tác doanh nghiệp.",
+      "b2bButton": "Yêu cầu báo giá B2B"
+    }
   }
 }
