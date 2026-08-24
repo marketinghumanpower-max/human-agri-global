@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { PRIVACY_SECTIONS } from '../data/privacyData'
 import { PrivacySidebar } from './PrivacySidebar'
-import { PrivacyHero3D } from './3d/PrivacyHero3D'
 import {
   ShieldCheck,
   Lock,
@@ -15,7 +14,7 @@ import {
   Mail,
   Phone,
   Building,
-  Sparkles,
+  Shield,
 } from 'lucide-react'
 
 export const PrivacyPage: React.FC = () => {
@@ -34,7 +33,7 @@ export const PrivacyPage: React.FC = () => {
 
     const observerOptions: IntersectionObserverInit = {
       root: null,
-      rootMargin: '-20% 0px -60% 0px',
+      rootMargin: '-15% 0px -50% 0px',
       threshold: 0,
     }
 
@@ -51,7 +50,7 @@ export const PrivacyPage: React.FC = () => {
     setActiveSectionId(id)
     const el = document.getElementById(id)
     if (el) {
-      const offset = 100
+      const offset = 112
       const bodyRect = document.body.getBoundingClientRect().top
       const elementRect = el.getBoundingClientRect().top
       const elementPosition = elementRect - bodyRect
@@ -71,77 +70,81 @@ export const PrivacyPage: React.FC = () => {
   )
 
   return (
-    <div className="min-h-screen bg-[#f9f9f9] dark:bg-[#0b100c] text-[#1a1c1c] dark:text-slate-100 transition-colors duration-300 font-sans">
-      {/* HERO SECTION WITH 3D CANVAS */}
-      <section className="relative min-h-[460px] md:min-h-[500px] flex items-center justify-center overflow-hidden bg-[#1B3D1E] text-white">
-        {/* Background 3D Canvas Overlay */}
-        <div className="absolute inset-0 z-0 opacity-80 pointer-events-auto">
-          <PrivacyHero3D />
-        </div>
+    <div className="min-h-screen bg-[#FAFBF9] text-[#17251C] transition-colors duration-300 font-sans antialiased">
+      {/* HERO SECTION — Clean B2B Legal Corporate Header (No 3D / No Debug labels) */}
+      <section
+        className="relative py-16 md:py-20 px-6 overflow-hidden text-white"
+        style={{
+          background: 'linear-gradient(120deg, #173D24 0%, #0C301C 62%, #283E18 100%)',
+        }}
+      >
+        {/* Subtle 2D background pattern overlay (opacity ~0.04) */}
+        <div
+          className="absolute inset-0 opacity-[0.04] pointer-events-none"
+          style={{
+            backgroundImage: `radial-gradient(circle at 25% 25%, #FFFFFF 1px, transparent 1px), radial-gradient(circle at 75% 75%, #FFFFFF 1px, transparent 1px)`,
+            backgroundSize: '36px 36px',
+          }}
+        />
 
-        {/* Ambient Gradient Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#1B3D1E] via-transparent to-black/40 z-0 pointer-events-none" />
-        <div className="absolute -left-20 -top-20 w-96 h-96 bg-[#88d982]/15 blur-3xl rounded-full pointer-events-none" />
-        <div className="absolute -right-20 -bottom-20 w-96 h-96 bg-[#B8860B]/20 blur-3xl rounded-full pointer-events-none" />
-
-        {/* Hero Text & Badges */}
-        <div className="relative z-10 text-center px-4 md:px-8 max-w-4xl mx-auto py-16">
+        {/* Hero Content */}
+        <div className="relative z-10 text-center max-w-4xl mx-auto">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-[#ffdea6] text-xs font-bold uppercase tracking-widest mb-6 shadow-lg"
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 border border-white/15 text-[#C49A35] text-[11px] font-bold uppercase tracking-[0.12em] mb-4"
           >
-            <Sparkles className="w-4 h-4 text-[#ffdea6]" />
-            CHÍNH SÁCH BẢO MẬT & DỮ LIỆU B2B
+            <Shield className="w-3.5 h-3.5 text-[#C49A35]" />
+            <span>CHÍNH SÁCH BẢO MẬT &amp; DỮ LIỆU B2B</span>
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-3xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight font-display"
+            transition={{ duration: 0.5, delay: 0.1 }}
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5 leading-[1.06] font-serif max-w-[900px] mx-auto"
           >
             Cam kết bảo vệ thông tin của bạn
           </motion.h1>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base md:text-lg text-slate-200 max-w-2xl mx-auto leading-relaxed font-normal"
+            transition={{ duration: 0.5, delay: 0.18 }}
+            className="text-base md:text-[18px] text-white/75 max-w-[760px] mx-auto leading-[1.7] font-normal"
           >
-            Human Agri Global tôn trọng quyền riêng tư và cam kết bảo vệ thông tin đối tác &amp; doanh nghiệp một cách an toàn, minh bạch theo tiêu chuẩn quốc tế.
+            Human Agri Global tôn trọng quyền riêng tư và cam kết bảo vệ thông tin đối tác &amp; doanh nghiệp một cách an toàn, minh bạch và phù hợp với quy định hiện hành.
           </motion.p>
 
-          {/* Quick Metrics Badges */}
+          {/* Trust Badges */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 0, scale: 0.98 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-slate-300"
+            transition={{ duration: 0.5, delay: 0.25 }}
+            className="mt-7 flex flex-wrap items-center justify-center gap-3 text-xs font-medium text-white/80"
           >
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-black/30 backdrop-blur-sm border border-white/10">
-              <Lock className="w-3.5 h-3.5 text-[#88d982]" />
-              <span>Mã hóa SSL 256-bit</span>
+            <div className="h-9 px-3.5 rounded-full bg-white/[0.06] border border-white/10 flex items-center gap-2 text-xs">
+              <Lock className="w-3.5 h-3.5 text-[#79D993]" />
+              <span>Bảo mật kết nối</span>
             </div>
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-black/30 backdrop-blur-sm border border-white/10">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#ffdea6]" />
-              <span>Chuẩn ISO/IEC 27001</span>
+            <div className="h-9 px-3.5 rounded-full bg-white/[0.06] border border-white/10 flex items-center gap-2 text-xs">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#C49A35]" />
+              <span>Quản lý dữ liệu an toàn</span>
             </div>
-            <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-black/30 backdrop-blur-sm border border-white/10">
-              <FileCheck className="w-3.5 h-3.5 text-[#88d982]" />
-              <span>Tuân thủ GDPR & CISG</span>
+            <div className="h-9 px-3.5 rounded-full bg-white/[0.06] border border-white/10 flex items-center gap-2 text-xs">
+              <FileCheck className="w-3.5 h-3.5 text-[#79D993]" />
+              <span>Minh bạch quyền riêng tư</span>
             </div>
           </motion.div>
         </div>
       </section>
 
       {/* MAIN CONTENT CONTAINER */}
-      <main className="max-w-[1440px] mx-auto px-4 md:px-12 py-16 md:py-24">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
-          {/* SIDEBAR NAVIGATION (3 COLS) */}
-          <div className="lg:col-span-3">
+      <main className="w-full max-w-[1320px] mx-auto px-4 md:px-8 lg:px-12 py-16 md:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          {/* SIDEBAR NAVIGATION (3 COLS) — Sticky container moving along scroll */}
+          <div className="lg:col-span-3 lg:sticky lg:top-[96px] self-start">
             <PrivacySidebar
               sections={PRIVACY_SECTIONS}
               activeSectionId={activeSectionId}
@@ -152,132 +155,140 @@ export const PrivacyPage: React.FC = () => {
           </div>
 
           {/* ARTICLE CONTENT (9 COLS) */}
-          <article className="lg:col-span-9 space-y-12">
+          <article className="lg:col-span-9 space-y-8">
             <AnimatePresence mode="popLayout">
-              {filteredSections.map((section, index) => (
-                <motion.div
-                  key={section.id}
-                  id={section.id}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: '-50px' }}
-                  transition={{ duration: 0.5, delay: index * 0.05 }}
-                  className={`scroll-mt-32 p-6 md:p-8 rounded-3xl bg-white dark:bg-[#131914] border transition-all duration-300 shadow-sm ${
-                    activeSectionId === section.id
-                      ? 'border-[#0d631b] dark:border-[#2e7d32] ring-2 ring-[#0d631b]/10 dark:ring-[#2e7d32]/20 shadow-md'
-                      : 'border-slate-200/80 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
-                  }`}
-                >
-                  {/* Section Title Header */}
-                  <div className="flex items-start gap-4 mb-6 pb-6 border-b border-slate-100 dark:border-slate-800">
-                    <span className="flex items-center justify-center w-12 h-12 rounded-2xl bg-[#0d631b]/10 dark:bg-[#2e7d32]/20 text-[#0d631b] dark:text-[#88d982] text-xl font-bold font-mono shrink-0 shadow-inner">
-                      {section.num}
-                    </span>
-                    <div>
-                      <h2 className="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white tracking-tight font-display mb-1">
-                        {section.title}
-                      </h2>
-                      <p className="text-xs md:text-sm text-slate-500 dark:text-slate-400 font-medium">
-                        {section.description}
-                      </p>
+              {filteredSections.map((section, index) => {
+                const isActive = activeSectionId === section.id
+                return (
+                  <motion.div
+                    key={section.id}
+                    id={section.id}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: '-40px' }}
+                    transition={{ duration: 0.4, delay: index * 0.04 }}
+                    className={`scroll-mt-28 p-6 sm:p-8 rounded-2xl bg-white border transition-all duration-200 ${
+                      isActive
+                        ? 'border-[#0FA958]/35 ring-1 ring-[#0FA958]/10'
+                        : 'border-[rgba(20,52,36,0.07)]'
+                    }`}
+                  >
+                    {/* Section Title Header */}
+                    <div className="grid grid-cols-[48px_1fr] gap-4.5 items-start pb-5 mb-6 border-b border-[rgba(20,52,36,0.07)]">
+                      <span className="w-12 h-12 rounded-xl bg-[#EAF2EB] text-[#087750] text-lg font-bold flex items-center justify-center font-mono shrink-0">
+                        {section.num}
+                      </span>
+                      <div>
+                        <h2 className="text-2xl md:text-[28px] font-bold text-[#111D30] tracking-[-0.025em] leading-[1.18] mb-1 font-serif">
+                          {section.title}
+                        </h2>
+                        <p className="text-xs md:text-sm text-[#738097] font-medium leading-normal">
+                          {section.description}
+                        </p>
+                      </div>
                     </div>
-                  </div>
 
-                  {/* Section Subsections */}
-                  <div className="space-y-5 text-sm md:text-base leading-relaxed text-slate-600 dark:text-slate-300">
-                    {section.subsections.map((sub, idx) => {
-                      if (sub.type === 'paragraph') {
-                        return <p key={idx}>{sub.content as string}</p>
-                      }
+                    {/* Section Subsections - Controlled line width max-w-[78ch] */}
+                    <div className="space-y-4 text-sm md:text-base leading-[1.75] text-[#53627A] max-w-[78ch]">
+                      {section.subsections.map((sub, idx) => {
+                        if (sub.type === 'paragraph') {
+                          return <p key={idx}>{sub.content as string}</p>
+                        }
 
-                      if (sub.type === 'list') {
-                        return (
-                          <ul key={idx} className="space-y-3 my-4 pl-2">
-                            {(sub.content as string[]).map((item, itemIdx) => (
-                              <li key={itemIdx} className="flex items-start gap-3">
-                                <span className="w-2 h-2 rounded-full bg-[#0d631b] dark:bg-[#88d982] mt-2 shrink-0 shadow-sm" />
-                                <span>{item}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        )
-                      }
+                        if (sub.type === 'list') {
+                          return (
+                            <ul key={idx} className="space-y-2.5 my-4 pl-1">
+                              {(sub.content as string[]).map((item, itemIdx) => (
+                                <li key={itemIdx} className="flex items-start gap-3">
+                                  <span className="w-2 h-2 rounded-full bg-[#0FA958] mt-2 shrink-0" />
+                                  <span>{item}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          )
+                        }
 
-                      if (sub.type === 'info') {
-                        return (
-                          <div
-                            key={idx}
-                            className="p-4 md:p-5 rounded-2xl bg-[#0d631b]/5 dark:bg-[#0d631b]/20 border border-[#0d631b]/20 text-[#0d631b] dark:text-[#88d982] flex items-start gap-3 text-xs md:text-sm my-4"
-                          >
-                            <Info className="w-5 h-5 shrink-0 mt-0.5" />
-                            <p>{sub.content as string}</p>
-                          </div>
-                        )
-                      }
+                        if (sub.type === 'info') {
+                          return (
+                            <div
+                              key={idx}
+                              className="p-4 rounded-xl bg-[#F2FAF5] border border-[#0FA958]/18 text-[#297048] flex items-start gap-3 text-xs md:text-sm my-4 leading-relaxed"
+                            >
+                              <Info className="w-4 h-4 shrink-0 mt-0.5" />
+                              <p>{sub.content as string}</p>
+                            </div>
+                          )
+                        }
 
-                      if (sub.type === 'warning') {
-                        return (
-                          <div
-                            key={idx}
-                            className="p-4 md:p-5 rounded-2xl bg-amber-500/10 border border-amber-500/20 text-amber-800 dark:text-amber-300 flex items-start gap-3 text-xs md:text-sm my-4"
-                          >
-                            <AlertCircle className="w-5 h-5 shrink-0 mt-0.5 text-amber-600 dark:text-amber-400" />
-                            <p>{sub.content as string}</p>
-                          </div>
-                        )
-                      }
+                        if (sub.type === 'warning') {
+                          return (
+                            <div
+                              key={idx}
+                              className="p-4 rounded-xl bg-[#FFF8ED] border border-[rgba(205,143,30,0.20)] text-[#9A5A12] flex items-start gap-3 text-xs md:text-sm my-4 leading-relaxed"
+                            >
+                              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-[#9A5A12]" />
+                              <p>{sub.content as string}</p>
+                            </div>
+                          )
+                        }
 
-                      if (sub.type === 'success') {
-                        return (
-                          <div
-                            key={idx}
-                            className="p-4 md:p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-800 dark:text-emerald-300 flex items-start gap-3 text-xs md:text-sm my-4"
-                          >
-                            <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400" />
-                            <p>{sub.content as string}</p>
-                          </div>
-                        )
-                      }
+                        if (sub.type === 'success') {
+                          return (
+                            <div
+                              key={idx}
+                              className="p-4 rounded-xl bg-[#F2FAF5] border border-[#0FA958]/18 text-[#297048] flex items-start gap-3 text-xs md:text-sm my-4 leading-relaxed"
+                            >
+                              <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-[#0FA958]" />
+                              <p>{sub.content as string}</p>
+                            </div>
+                          )
+                        }
 
-                      return null
-                    })}
-                  </div>
-                </motion.div>
-              ))}
+                        return null
+                      })}
+                    </div>
+                  </motion.div>
+                )
+              })}
             </AnimatePresence>
 
             {/* DATA PROTECTION OFFICER (DPO) BANNER */}
             <motion.div
-              initial={{ opacity: 0, scale: 0.98 }}
-              whileInView={{ opacity: 1, scale: 1 }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="mt-16 p-8 md:p-10 rounded-3xl bg-gradient-to-br from-[#1B3D1E] via-[#0d631b] to-[#07101d] text-white shadow-xl relative overflow-hidden"
+              transition={{ duration: 0.5 }}
+              className="mt-12 p-8 sm:p-10 rounded-2xl text-white relative overflow-hidden"
+              style={{
+                background: 'linear-gradient(115deg, #1B5728 0%, #0C402A 70%, #0A2530 100%)',
+              }}
             >
-              <div className="absolute right-0 bottom-0 w-80 h-80 bg-[#B8860B]/10 rounded-full blur-3xl pointer-events-none" />
               <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-                <div className="md:col-span-8 space-y-3">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-[#ffdea6] text-xs font-bold uppercase tracking-wider">
+                <div className="md:col-span-8 space-y-2.5">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[#C49A35] text-[11px] font-bold uppercase tracking-wider">
                     <Eye className="w-3.5 h-3.5" />
-                    BỘ PHẬN BẢO VỆ DỮ LIỆU (DPO)
+                    <span>BỘ PHẬN BẢO VỆ DỮ LIỆU (DPO)</span>
                   </div>
-                  <h3 className="text-2xl md:text-3xl font-extrabold font-display">
+                  <h3
+                    className="font-serif font-bold text-white leading-[1.18] tracking-[-0.025em]"
+                    style={{ fontSize: 'clamp(24px, 2.6vw, 34px)' }}
+                  >
                     Bạn cần tư vấn hoặc giải đáp về bảo mật?
                   </h3>
-                  <p className="text-sm text-slate-300 leading-relaxed">
+                  <p className="text-sm text-white/75 leading-relaxed font-normal">
                     Đội ngũ chuyên gia an ninh thông tin của Human Agri Global luôn sẵn sàng hỗ trợ giải đáp mọi thắc mắc của quý doanh nghiệp.
                   </p>
-                  <div className="pt-2 flex flex-wrap gap-4 text-xs font-medium text-slate-200">
+                  <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold text-white/85">
                     <div className="flex items-center gap-2">
-                      <Mail className="w-4 h-4 text-[#88d982]" />
-                      <span>dpo@humanagri.com</span>
+                      <Mail className="w-4 h-4 text-[#79D993]" />
+                      <span>dpo@agriglobal.vn</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Phone className="w-4 h-4 text-[#ffdea6]" />
-                      <span>+84 123 456 789</span>
+                      <Phone className="w-4 h-4 text-[#C49A35]" />
+                      <span>+84 1900 6868</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <Building className="w-4 h-4 text-[#88d982]" />
+                      <Building className="w-4 h-4 text-[#79D993]" />
                       <span>TP. Hồ Chí Minh, Việt Nam</span>
                     </div>
                   </div>
@@ -285,11 +296,11 @@ export const PrivacyPage: React.FC = () => {
 
                 <div className="md:col-span-4 flex justify-start md:justify-end">
                   <a
-                    href="mailto:dpo@humanagri.com"
-                    className="inline-flex items-center gap-2 py-3.5 px-6 rounded-2xl bg-[#B8860B] hover:bg-[#a07409] text-white font-semibold text-xs transition-all shadow-lg active:scale-95 group"
+                    href="mailto:dpo@agriglobal.vn"
+                    className="inline-flex items-center gap-2 h-[48px] px-6 rounded-xl bg-[#B98A14] hover:bg-[#A67A10] text-white font-bold text-xs transition-all hover:-translate-y-0.5 shadow-md active:translate-y-0 cursor-pointer"
                   >
                     <span>Gửi yêu cầu bảo mật</span>
-                    <ChevronRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                    <ChevronRight className="w-4 h-4" />
                   </a>
                 </div>
               </div>
@@ -300,3 +311,4 @@ export const PrivacyPage: React.FC = () => {
     </div>
   )
 }
+

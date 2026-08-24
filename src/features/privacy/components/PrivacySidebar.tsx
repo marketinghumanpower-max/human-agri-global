@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import type { PrivacySection } from '../types/privacy'
 import { Search, Copy, Check, ShieldCheck, ArrowUpRight } from 'lucide-react'
 
@@ -19,6 +19,8 @@ export const PrivacySidebar: React.FC<PrivacySidebarProps> = ({
 }) => {
   const [copied, setCopied] = useState(false)
   const [scrollProgress, setScrollProgress] = useState(0)
+  const [offsetY, setOffsetY] = useState(0)
+  const activeItemRef = useRef<HTMLAnchorElement | null>(null)
 
   useEffect(() => {
     const handleScroll = () => {
@@ -27,11 +29,27 @@ export const PrivacySidebar: React.FC<PrivacySidebarProps> = ({
         const progress = Math.min(100, Math.max(0, (window.scrollY / totalHeight) * 100))
         setScrollProgress(progress)
       }
+
+      // Smooth subtle floating offset when user scrolls
+      const currentScroll = window.scrollY
+      const translateY = Math.sin(currentScroll * 0.003) * 6
+      setOffsetY(translateY)
     }
 
     window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
+
+  // Auto-scroll active sidebar item into view inside the navigation menu container
+  useEffect(() => {
+    if (activeItemRef.current) {
+      activeItemRef.current.scrollIntoView({
+        behavior: 'smooth',
+        block: 'nearest',
+        inline: 'nearest',
+      })
+    }
+  }, [activeSectionId])
 
   const handleCopyLink = () => {
     navigator.clipboard.writeText(window.location.href)
@@ -46,42 +64,44 @@ export const PrivacySidebar: React.FC<PrivacySidebarProps> = ({
   )
 
   return (
-    <aside className="sticky top-28 space-y-6">
-      {/* Search & Reading Progress Card */}
-      <div className="p-5 rounded-2xl bg-white dark:bg-[#151c16] border border-slate-200/80 dark:border-slate-800 shadow-sm transition-all duration-300">
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#B8860B]">
-            <ShieldCheck className="w-4 h-4 text-[#0d631b]" />
-            MỤC LỤC CHÍNH SÁCH
+    <aside className="p-5 rounded-2xl bg-white dark:bg-[#151c16] border border-[rgba(20,52,36,0.07)] dark:border-slate-800 shadow-[0_8px_24px_rgba(18,42,30,0.05)] space-y-4">
+      {/* 1. Header: Search & Reading Progress */}
+      <div>
+        <div className="flex items-center justify-between mb-2.5">
+          <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#B8860B]">
+            <ShieldCheck className="w-4 h-4 text-[#087750]" />
+            <span>MỤC LỤC CHÍNH SÁCH</span>
           </div>
-          <span className="text-xs font-semibold text-slate-400 font-mono">
+          <span className="text-xs font-bold text-slate-400 font-mono">
             {Math.round(scrollProgress)}%
           </span>
         </div>
 
         {/* Scroll Progress Bar */}
-        <div className="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-5">
+        <div className="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden mb-3.5">
           <div
-            className="h-full bg-gradient-to-r from-[#0d631b] via-[#2e7d32] to-[#B8860B] transition-all duration-150 rounded-full"
+            className="h-full bg-[#0FA958] transition-all duration-150 rounded-full"
             style={{ width: `${scrollProgress}%` }}
           />
         </div>
 
         {/* Instant Search Input */}
         <div className="relative">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+          <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400 pointer-events-none" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => onSearchChange(e.target.value)}
             placeholder="Tìm kiếm điều khoản..."
-            className="w-full pl-9 pr-3 py-2.5 text-xs rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#0d631b] transition-all"
+            className="w-full h-[44px] pl-10 pr-3 text-xs rounded-xl bg-slate-50/70 dark:bg-slate-900 border border-[#DCE5DF] dark:border-slate-800 text-slate-900 dark:text-slate-100 placeholder:text-[#9AA6B5] focus:outline-none focus:bg-white focus:border-[#0FA958] focus:ring-2 focus:ring-[#0FA958]/07 transition-all"
           />
         </div>
       </div>
 
-      {/* Navigation List */}
-      <nav className="p-4 rounded-2xl bg-white dark:bg-[#151c16] border border-slate-200/80 dark:border-slate-800 shadow-sm max-h-[calc(100vh-280px)] overflow-y-auto custom-scrollbar">
+      <div className="h-px bg-slate-100 dark:bg-slate-800/80 -mx-1" />
+
+      {/* 2. Navigation List — Full natural list without cramped inner scroll */}
+      <nav>
         <div className="space-y-1">
           {filteredSections.length === 0 ? (
             <p className="text-xs text-slate-400 px-3 py-4 text-center">
@@ -98,29 +118,20 @@ export const PrivacySidebar: React.FC<PrivacySidebarProps> = ({
                     e.preventDefault()
                     onSelectSection(section.id)
                   }}
-                  className={`group flex items-center justify-between px-3 py-2.5 rounded-xl text-xs transition-all duration-200 ${
+                  className={`min-h-[42px] px-3 py-2 rounded-xl text-xs flex items-center gap-2.5 transition-all duration-180 ${
                     isActive
-                      ? 'bg-[#0d631b] text-white font-semibold shadow-md shadow-[#0d631b]/20 scale-[1.02]'
-                      : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:text-[#0d631b] dark:hover:text-[#88d982]'
+                      ? 'bg-[#F0F8F3] text-[#087750] border-l-[3px] border-[#0FA958] font-bold'
+                      : 'text-[#617083] hover:bg-[#F7F9F7] hover:text-[#274B35] font-medium'
                   }`}
                 >
-                  <div className="flex items-center gap-2.5 truncate pr-2">
-                    <span
-                      className={`text-[10px] font-bold font-mono px-1.5 py-0.5 rounded ${
-                        isActive
-                          ? 'bg-white/20 text-white'
-                          : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:bg-[#0d631b]/10 group-hover:text-[#0d631b]'
-                      }`}
-                    >
-                      {section.num}
-                    </span>
-                    <span className="truncate">{section.shortTitle}</span>
-                  </div>
-                  <ArrowUpRight
-                    className={`w-3.5 h-3.5 shrink-0 opacity-0 group-hover:opacity-100 transition-opacity ${
-                      isActive ? 'opacity-100 text-white' : 'text-slate-400'
+                  <span
+                    className={`text-[11px] font-mono shrink-0 ${
+                      isActive ? 'text-[#087750] font-bold' : 'text-slate-400'
                     }`}
-                  />
+                  >
+                    {section.num}
+                  </span>
+                  <span className="line-clamp-1 flex-1 text-left">{section.title}</span>
                 </a>
               )
             })
@@ -128,23 +139,27 @@ export const PrivacySidebar: React.FC<PrivacySidebarProps> = ({
         </div>
       </nav>
 
-      {/* Quick Action Button */}
+      <div className="h-px bg-slate-100 dark:bg-slate-800/80 -mx-1" />
+
+      {/* 3. Secondary Share Button */}
       <button
         onClick={handleCopyLink}
-        className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-xs font-semibold bg-slate-900 dark:bg-slate-800 text-white hover:bg-slate-800 dark:hover:bg-slate-700 transition-all shadow-sm active:scale-95"
+        className="w-full min-h-[42px] px-4 rounded-xl border border-[#DCE5DF] bg-slate-50/50 hover:bg-white hover:border-[#0FA958]/30 text-[#405268] hover:text-[#087750] text-xs font-semibold flex items-center justify-center gap-2 transition-all cursor-pointer shadow-2xs"
       >
         {copied ? (
           <>
-            <Check className="w-4 h-4 text-[#88d982]" />
-            <span>Đã sao chép liên kết!</span>
+            <Check className="w-4 h-4 text-[#0FA958]" />
+            <span className="text-[#0FA958]">Đã sao chép liên kết</span>
           </>
         ) : (
           <>
-            <Copy className="w-4 h-4 text-[#B8860B]" />
-            <span>Chia sẻ trang bảo mật</span>
+            <Copy className="w-4 h-4 text-slate-400" />
+            <span>Sao chép trang chính sách</span>
+            <ArrowUpRight className="w-3.5 h-3.5 text-slate-400 ml-auto" />
           </>
         )}
       </button>
     </aside>
   )
 }
+

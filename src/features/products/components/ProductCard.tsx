@@ -1,8 +1,7 @@
-import React, { useRef, useEffect } from 'react'
+import React, { useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion'
-import * as THREE from 'three'
 import { ArrowRight, ShieldCheck, Sparkles, Award } from 'lucide-react'
 import type { Product } from '../types/product'
 
@@ -16,7 +15,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, index, onView
   const { t } = useTranslation()
   const navigate = useNavigate()
   const cardRef = useRef<HTMLDivElement>(null)
-  const canvasRef = useRef<HTMLDivElement>(null)
 
   const handleCardClick = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -57,66 +55,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, index, onView
     y.set(0)
   }
 
-  // 3D Mini Mesh in Canvas Badge Overlay
-  useEffect(() => {
-    const container = canvasRef.current
-    if (!container) return
-
-    const width = container.clientWidth || 90
-    const height = container.clientHeight || 90
-
-    const scene = new THREE.Scene()
-    const camera = new THREE.PerspectiveCamera(50, width / height, 0.1, 100)
-    camera.position.z = 4.2
-
-    const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true })
-    renderer.setSize(width, height)
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
-    container.appendChild(renderer.domElement)
-
-    let geometry: THREE.BufferGeometry
-    if (product.categoryId === 'freeze-dried') {
-      geometry = new THREE.IcosahedronGeometry(1.1, 1)
-    } else if (product.categoryId === 'soft-dried') {
-      geometry = new THREE.TorusKnotGeometry(0.75, 0.25, 64, 16)
-    } else {
-      geometry = new THREE.DodecahedronGeometry(1.0, 0)
-    }
-
-    const material = new THREE.MeshStandardMaterial({
-      color: product.categoryId === 'freeze-dried' ? 0x88d982 : product.categoryId === 'soft-dried' ? 0xb8860b : 0x2e7d32,
-      roughness: 0.2,
-      metalness: 0.75,
-    })
-
-    const mesh = new THREE.Mesh(geometry, material)
-    scene.add(mesh)
-
-    const ambientLight = new THREE.AmbientLight(0xffffff, 1.2)
-    scene.add(ambientLight)
-
-    const pointLight = new THREE.PointLight(0xa3f69c, 3, 10)
-    pointLight.position.set(2, 3, 4)
-    scene.add(pointLight)
-
-    let animId: number
-    const animate = () => {
-      animId = requestAnimationFrame(animate)
-      mesh.rotation.x += 0.012
-      mesh.rotation.y += 0.018
-      renderer.render(scene, camera)
-    }
-    animate()
-
-    return () => {
-      cancelAnimationFrame(animId)
-      if (container.contains(renderer.domElement)) {
-        container.removeChild(renderer.domElement)
-      }
-      renderer.dispose()
-    }
-  }, [product.categoryId])
-
   return (
     <motion.div
       ref={cardRef}
@@ -141,7 +79,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, index, onView
         className="absolute inset-0 pointer-events-none rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-20"
       />
 
-      {/* 3D Floating Image Container */}
+      {/* Product Image Container */}
       <div
         className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-6 bg-slate-100 shadow-inner"
         style={{ transform: 'translateZ(28px)' }}
@@ -159,11 +97,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, index, onView
         <div className="absolute top-3.5 left-3.5 bg-slate-900/80 backdrop-blur-md px-3 py-1 rounded-full border border-emerald-400/40 text-emerald-300 text-[11px] font-semibold flex items-center gap-1.5 shadow-sm">
           <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
           <span>ISO 22000 & HACCP</span>
-        </div>
-
-        {/* 3D Mini Model Badge Canvas Overlay */}
-        <div className="absolute bottom-2 right-2 w-14 h-14 pointer-events-none opacity-85 group-hover:scale-125 transition-transform duration-500 z-10">
-          <div ref={canvasRef} className="w-full h-full" />
         </div>
       </div>
 

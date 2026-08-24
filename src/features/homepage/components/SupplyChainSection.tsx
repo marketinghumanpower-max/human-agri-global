@@ -66,7 +66,7 @@ export const SupplyChainSection: React.FC = () => {
 
                 {/* Step Highlight Badge */}
                 <div className="absolute top-6 left-6 bg-white/95 backdrop-blur-md px-4 py-2 rounded-2xl shadow-lg border border-white/60 flex items-center gap-2">
-                  <span className="w-2.5 h-2.5 rounded-full bg-[#00b14f] animate-pulse" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-[#2E7D32] animate-pulse" />
                   <span className="text-xs font-extrabold text-slate-900 uppercase tracking-wider">
                     Bước {steps[activeStep].num}: {steps[activeStep].title}
                   </span>
@@ -75,9 +75,9 @@ export const SupplyChainSection: React.FC = () => {
             </AnimatePresence>
 
             {/* Bottom Floating Quality Verified Badge */}
-            <div className="absolute bottom-6 left-6 right-6 bg-[#07101d]/90 backdrop-blur-xl p-5 rounded-2xl shadow-2xl border border-[#00b14f]/30 text-white flex items-center justify-between">
+            <div className="absolute bottom-6 left-6 right-6 bg-[#07101d]/90 backdrop-blur-xl p-5 rounded-2xl shadow-2xl border border-[#2E7D32]/30 text-white flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#00b14f]/20 text-[#00b14f]">
+                <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#2E7D32]/20 text-[#2E7D32]">
                   <ShieldCheck className="w-6 h-6" />
                 </span>
                 <div>
@@ -89,14 +89,14 @@ export const SupplyChainSection: React.FC = () => {
                   </p>
                 </div>
               </div>
-              <CheckCircle2 className="w-6 h-6 text-[#00b14f]" />
+              <CheckCircle2 className="w-6 h-6 text-[#2E7D32]" />
             </div>
           </div>
 
           {/* Right Structured Process List with Glowing Progress */}
           <div className="lg:col-span-6 flex flex-col justify-center">
             <div className="flex items-center gap-2 mb-3">
-              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black tracking-widest text-[#00b14f] bg-[#00b14f]/10 border border-[#00b14f]/30 uppercase shadow-xs">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-black tracking-widest text-[#2E7D32] bg-[#2E7D32]/10 border border-[#2E7D32]/30 uppercase shadow-xs">
                 <Workflow className="w-3.5 h-3.5" />
                 {t('home:supplyChain.badge')}
               </span>
@@ -116,14 +116,14 @@ export const SupplyChainSection: React.FC = () => {
                     whileHover={{ x: 4 }}
                     className={`p-5 rounded-2xl border transition-all duration-300 cursor-pointer flex items-start gap-4 ${
                       isActive
-                        ? 'bg-[#07101d] text-white border-[#00b14f]/50 shadow-2xl scale-[1.02]'
+                        ? 'bg-[#07101d] text-white border-[#2E7D32]/50 shadow-2xl scale-[1.02]'
                         : 'bg-white/80 hover:bg-white text-slate-800 border-slate-200/90 shadow-xs'
                     }`}
                   >
                     <div
                       className={`p-3 rounded-xl flex items-center justify-center font-bold text-sm transition-colors ${
                         isActive
-                          ? 'bg-[#00b14f] text-slate-950'
+                          ? 'bg-[#2E7D32] text-white'
                           : 'bg-slate-100 text-[#07101d]'
                       }`}
                     >
@@ -136,7 +136,7 @@ export const SupplyChainSection: React.FC = () => {
                           {step.title}
                         </h3>
                         <span className={`text-xs font-extrabold px-3 py-0.5 rounded-full ${
-                          isActive ? 'bg-[#00b14f]/20 text-[#00b14f] border border-[#00b14f]/30' : 'text-slate-500 bg-slate-100'
+                          isActive ? 'bg-[#2E7D32]/20 text-[#2E7D32] border border-[#2E7D32]/30' : 'text-slate-500 bg-slate-100'
                         }`}>
                           BƯỚC {step.num}
                         </span>

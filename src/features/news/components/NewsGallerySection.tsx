@@ -34,7 +34,7 @@ export const GALLERY_ITEMS = [
 
 export const NewsGallerySection: React.FC = () => {
   return (
-    <section className="mb-[84px] pt-8 border-t border-slate-200/80">
+    <section className="mb-10 pt-6 mt-8 border-t border-slate-200/80">
       <div className="flex items-center justify-between mb-7">
         <div>
           <span className="text-[11px] font-black text-[#2D873A] uppercase tracking-widest block mb-1">

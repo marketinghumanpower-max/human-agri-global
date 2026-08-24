@@ -47,13 +47,13 @@ export const TrustStrip: React.FC = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
                 whileHover={{ y: -4 }}
-                className="flex flex-col p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-[#00b14f]/60 shadow-lg transition-all duration-300 group text-center md:text-left"
+                className="flex flex-col p-6 rounded-2xl bg-white/5 backdrop-blur-sm border border-white/10 hover:border-[#2E7D32]/60 shadow-lg transition-all duration-300 group text-center md:text-left"
               >
                 <div className="flex items-center justify-center md:justify-start gap-3 mb-3">
-                  <div className="p-2.5 rounded-xl bg-white/10 text-[#00b14f] group-hover:scale-110 transition-transform duration-300">
+                  <div className="p-2.5 rounded-xl bg-white/10 text-[#2E7D32] group-hover:scale-110 transition-transform duration-300">
                     <IconComponent className="w-6 h-6" />
                   </div>
-                  <span className="text-3xl sm:text-4xl lg:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#00b14f] via-[#00d660] to-[#0068ff] group-hover:scale-105 transition-transform duration-300">
+                  <span className="text-3xl sm:text-4xl lg:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#2E7D32] via-[#C59B27] to-[#004B87] group-hover:scale-105 transition-transform duration-300">
                     {metric.count}
                   </span>
                 </div>

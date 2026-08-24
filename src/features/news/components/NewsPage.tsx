@@ -13,7 +13,7 @@ export const NewsPage: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<ArticleCategory>('ALL')
   const [searchQuery, setSearchQuery] = useState('')
   const [selectedArticle, setSelectedArticle] = useState<NewsArticle | null>(null)
-  const [visibleCount, setVisibleCount] = useState(6)
+  const [visibleCount, setVisibleCount] = useState(8)
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -65,7 +65,7 @@ export const NewsPage: React.FC = () => {
   }, [filteredArticles, featuredArticle, visibleCount])
 
   const handleLoadMore = () => {
-    setVisibleCount((prev) => prev + 4)
+    setVisibleCount((prev) => prev + 6)
   }
 
   const handleSelectArticleById = (id: string) => {
@@ -91,8 +91,8 @@ export const NewsPage: React.FC = () => {
       />
 
       {/* 2. Main Page Layout (8 cols Main News + 4 cols Rich Sidebar) */}
-      <main className="max-w-[1280px] mx-auto px-6 md:px-12 lg:px-16 pt-10 pb-[96px]">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-[40px]">
+      <main className="max-w-[1280px] mx-auto px-6 md:px-12 lg:px-16 pt-6 pb-[60px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-[36px] items-start">
           {/* Main Content (8 cols) */}
           <div className="lg:col-span-8">
             {/* Featured Article Story */}
@@ -103,17 +103,35 @@ export const NewsPage: React.FC = () => {
               />
             )}
 
-            {/* Secondary Articles Grid */}
-            <NewsGridSection
-              articles={gridArticles}
-              onSelectArticle={(art) => setSelectedArticle(art)}
-              hasMore={hasMore}
-              onLoadMore={handleLoadMore}
-            />
+            {/* Empty state when no articles match filter */}
+            {gridArticles.length === 0 && !featuredArticle ? (
+              <div className="bg-[#FAFBF9] border border-slate-200/80 rounded-2xl p-10 text-center my-4">
+                <p className="text-slate-500 font-medium text-base mb-3">
+                  Không tìm thấy bài viết nào phù hợp với yêu cầu của bạn.
+                </p>
+                <button
+                  onClick={() => {
+                    setSelectedCategory('ALL')
+                    setSearchQuery('')
+                  }}
+                  className="px-5 py-2.5 bg-[#2E7D32] text-white rounded-full text-sm font-bold shadow-md hover:bg-emerald-800 transition-colors"
+                >
+                  Xem tất cả bài viết
+                </button>
+              </div>
+            ) : (
+              /* Secondary Articles Grid */
+              <NewsGridSection
+                articles={gridArticles}
+                onSelectArticle={(art) => setSelectedArticle(art)}
+                hasMore={hasMore}
+                onLoadMore={handleLoadMore}
+              />
+            )}
           </div>
 
           {/* Rich Sidebar (4 cols) */}
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-4 space-y-6">
             <NewsSidebar onSelectArticleById={handleSelectArticleById} />
           </div>
         </div>

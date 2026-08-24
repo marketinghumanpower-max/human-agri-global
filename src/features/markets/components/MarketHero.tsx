@@ -34,7 +34,7 @@ export const MarketHero: React.FC = () => {
             className="text-4xl md:text-6xl font-black leading-[1.1] text-gray-900 tracking-tight mb-6"
           >
             Nông sản Việt kết nối{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2E7D32] via-[#00b14f] to-[#17251C]">
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#2E7D32] via-[#4CAF50] to-[#004B87]">
               thị trường toàn cầu
             </span>
           </motion.h1>

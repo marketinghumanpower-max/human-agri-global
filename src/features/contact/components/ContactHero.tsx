@@ -1,79 +1,85 @@
 import { motion } from 'framer-motion'
-import { Mail, PhoneCall, ArrowRight } from 'lucide-react'
+import { Mail, PhoneCall, ArrowUpRight } from 'lucide-react'
 
 export const ContactHero = () => {
   return (
-    <header className="relative w-full min-h-[560px] lg:h-[600px] flex flex-col justify-end pb-16 lg:pb-24 pt-28 overflow-hidden bg-[#1A1C19]">
-      {/* Background Image with Overlay */}
+    <header className="relative w-full min-h-[500px] flex flex-col justify-center py-20 overflow-hidden bg-[#061A10]">
+      {/* Background Image with Directional Overlay */}
       <div className="absolute inset-0 z-0">
-        <div 
-          className="w-full h-full bg-cover bg-center opacity-40 mix-blend-luminosity scale-105 transform transition-transform duration-1000"
+        <div
+          className="w-full h-full bg-cover bg-center opacity-30 mix-blend-luminosity scale-105"
           style={{
-            backgroundImage: `url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5nINbAeyFRSsdpsG1qYaYKJeHr8wsWSG9AD0QTclVk7MDBUBI_aSajM5U2g5Rqoe--XYQBeoi4eslFvpU9OfJMDJDlY5lbd0QaY3eaai6OcA-_9nsVeyOntLp2-EEGVu6ayuJ9AZamvTWhFNXuAMBoH68i5JUiv4pm6xZCJsTkJoKM-OiPtj3sGPPOGn0L-JuAuFTGjOOU3SnCksI0bpYwzWovzQ5tZrH0yXF2jeuUfqZDxplS9CN')`
+            backgroundImage: `url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1600&auto=format&fit=crop')`,
           }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#1A1C19] via-[#1A1C19]/60 to-transparent" />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'linear-gradient(90deg, rgba(6,26,16,0.88) 0%, rgba(6,26,16,0.76) 50%, rgba(6,26,16,0.56) 100%)',
+          }}
+        />
       </div>
 
-      <div className="relative z-10 px-4 sm:px-8 md:px-16 w-full max-w-7xl mx-auto flex flex-col lg:flex-row gap-10 items-start lg:items-end justify-between">
+      <div className="relative z-10 px-4 sm:px-8 md:px-16 w-full max-w-7xl mx-auto flex flex-col lg:flex-row gap-10 items-start lg:items-center justify-between">
         {/* Left Column Text */}
-        <motion.div 
-          initial={{ opacity: 0, y: 30 }}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 0.6 }}
           className="max-w-2xl text-white w-full lg:w-7/12"
         >
-          <span className="inline-block text-xs font-bold text-[#B8860B] uppercase tracking-[0.2em] mb-4 bg-[#B8860B]/10 px-3 py-1 rounded-full border border-[#B8860B]/20">
-            Liên hệ hợp tác
+          <span className="inline-block text-[13px] font-bold text-[#C49A35] uppercase tracking-[0.12em] mb-3">
+            LIÊN HỆ HỢP TÁC
           </span>
-          <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white leading-tight">
+          <h1
+            className="font-serif font-bold text-white tracking-[-0.035em] leading-[1.08] mb-5"
+            style={{ fontSize: 'clamp(38px, 4.2vw, 56px)' }}
+          >
             Kết nối để cùng phát triển chuỗi giá trị nông sản bền vững
           </h1>
-          <p className="text-base sm:text-lg text-emerald-100/80 max-w-xl font-normal leading-relaxed">
+          <p className="text-base sm:text-[18px] text-white/70 max-w-xl font-normal leading-[1.7]">
             Human Agri Global luôn sẵn sàng lắng nghe và hỗ trợ đối tác, khách hàng trong nhu cầu hợp tác và phát triển thị trường toàn cầu.
           </p>
         </motion.div>
 
-        {/* Quick Contact Shortcuts */}
-        <motion.div 
-          initial={{ opacity: 0, y: 30 }}
+        {/* Quick Contact Cards */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="w-full lg:w-4/12 flex flex-col space-y-4"
+          transition={{ duration: 0.6, delay: 0.15 }}
+          className="w-full lg:w-4/12 flex flex-col space-y-3.5"
         >
-          <a 
-            href="mailto:contact@agriglobal.vn" 
-            className="group flex items-center justify-between p-5 sm:p-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl hover:bg-white/20 transition-all duration-300 shadow-xl"
+          <a
+            href="mailto:contact@agriglobal.vn"
+            className="group grid grid-cols-[48px_1fr_auto] items-center gap-4 min-h-[92px] p-4 sm:p-5 bg-white/[0.055] backdrop-blur-md border border-white/10 rounded-[18px] hover:bg-white/[0.09] hover:border-white/20 transition-all duration-200"
           >
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 rounded-xl bg-[#2e7d32]/40 flex items-center justify-center border border-[#88d982]/30 text-[#88d982]">
-                <Mail className="w-6 h-6" />
-              </div>
-              <div>
-                <p className="text-xs text-emerald-200/70 font-medium uppercase tracking-wider">Email chúng tôi</p>
-                <p className="text-white text-base font-semibold">contact@agriglobal.vn</p>
-              </div>
+            <div className="w-[48px] h-[48px] rounded-[13px] bg-[#23833A]/22 border border-[#59D67F]/22 flex items-center justify-center text-[#79D993]">
+              <Mail className="w-5 h-5" />
             </div>
-            <ArrowRight className="w-5 h-5 text-white/80 group-hover:translate-x-1 transition-transform" />
+            <div>
+              <p className="text-[11px] text-emerald-200/60 font-bold uppercase tracking-wider">Email chúng tôi</p>
+              <p className="text-white text-sm sm:text-base font-semibold mt-0.5">contact@agriglobal.vn</p>
+            </div>
+            <ArrowUpRight className="w-4 h-4 text-white/60 group-hover:text-[#79D993] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </a>
 
-          <a 
-            href="tel:+8419006868" 
-            className="group flex items-center justify-between p-5 sm:p-6 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl hover:bg-white/20 transition-all duration-300 shadow-xl"
+          <a
+            href="tel:+8419006868"
+            className="group grid grid-cols-[48px_1fr_auto] items-center gap-4 min-h-[92px] p-4 sm:p-5 bg-white/[0.055] backdrop-blur-md border border-white/10 rounded-[18px] hover:bg-white/[0.09] hover:border-white/20 transition-all duration-200"
           >
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 rounded-xl bg-[#2e7d32]/40 flex items-center justify-center border border-[#88d982]/30 text-[#88d982]">
-                <PhoneCall className="w-6 h-6" />
-              </div>
-              <div>
-                <p className="text-xs text-emerald-200/70 font-medium uppercase tracking-wider">Hotline tư vấn</p>
-                <p className="text-white text-base font-semibold">+84 1900 6868</p>
-              </div>
+            <div className="w-[48px] h-[48px] rounded-[13px] bg-[#23833A]/22 border border-[#59D67F]/22 flex items-center justify-center text-[#79D993]">
+              <PhoneCall className="w-5 h-5" />
             </div>
-            <ArrowRight className="w-5 h-5 text-white/80 group-hover:translate-x-1 transition-transform" />
+            <div>
+              <p className="text-[11px] text-emerald-200/60 font-bold uppercase tracking-wider">Hotline tư vấn</p>
+              <p className="text-white text-sm sm:text-base font-semibold mt-0.5">+84 1900 6868</p>
+            </div>
+            <ArrowUpRight className="w-4 h-4 text-white/60 group-hover:text-[#79D993] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
           </a>
         </motion.div>
       </div>
     </header>
   )
 }
+

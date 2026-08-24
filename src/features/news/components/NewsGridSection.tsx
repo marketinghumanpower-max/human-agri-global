@@ -48,12 +48,11 @@ export const NewsGridSection: React.FC<NewsGridSectionProps> = ({
   }
 
   return (
-    <section className="mb-10">
+    <section className="mb-6">
       <motion.div
         variants={containerVariants}
         initial="hidden"
-        whileInView="show"
-        viewport={{ once: true, margin: '-40px' }}
+        animate="show"
         className="grid grid-cols-1 md:grid-cols-2 gap-[28px]"
       >
         {articles.map((art) => (
@@ -133,10 +132,10 @@ export const NewsGridSection: React.FC<NewsGridSectionProps> = ({
 
       {/* Load More */}
       {hasMore && (
-        <div className="mt-10 flex justify-center">
+        <div className="mt-6 flex justify-center">
           <button
             onClick={onLoadMore}
-            className="group h-[50px] px-[28px] rounded-full border border-slate-300 text-[#17251C] font-bold text-sm hover:border-[#2D873A] hover:text-[#2D873A] hover:bg-emerald-50 transition-all duration-300 flex items-center gap-2"
+            className="group h-[46px] px-[26px] rounded-full border border-slate-300 text-[#17251C] font-bold text-sm hover:border-[#2D873A] hover:text-[#2D873A] hover:bg-emerald-50 transition-all duration-300 flex items-center gap-2"
           >
             Xem thêm bài viết →
           </button>

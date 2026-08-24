@@ -37,7 +37,7 @@ export const NewsFeaturedSection: React.FC<NewsFeaturedSectionProps> = ({
         transition={{ duration: 0.5, ease: 'easeOut' }}
         onClick={() => onSelectArticle(article)}
         aria-label={`Bài viết tiêu điểm: ${article.title}`}
-        className="group cursor-pointer grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start bg-[#F8FAF8] hover:bg-emerald-50/60 border border-[rgba(20,60,40,.08)] p-[34px] rounded-[26px] transition-all duration-300 shadow-[0_12px_30px_rgba(18,42,30,.05)] hover:shadow-[0_20px_40px_rgba(18,42,30,.08)]"
+        className="group cursor-pointer grid grid-cols-1 lg:grid-cols-12 gap-6 items-center bg-[#F8FAF8] hover:bg-emerald-50/60 border border-[rgba(20,60,40,.08)] p-[20px] lg:p-[24px] rounded-[22px] transition-all duration-300 shadow-[0_12px_30px_rgba(18,42,30,.05)] hover:shadow-[0_20px_40px_rgba(18,42,30,.08)]"
       >
         {/* Image — 7 columns */}
         <div className="lg:col-span-7 overflow-hidden rounded-[20px] bg-[linear-gradient(90deg,#F2F5F2_25%,#F7F9F7_50%,#F2F5F2_75%)] relative flex-shrink-0 aspect-[16/10]">

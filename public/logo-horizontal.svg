@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 100" width="100%" height="100%">
+  <defs>
+    <!-- Gradients for HAG letters -->
+    <linearGradient id="h-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C158"/>
+      <stop offset="50%" stop-color="#C59B27"/>
+      <stop offset="100%" stop-color="#997513"/>
+    </linearGradient>
+    
+    <linearGradient id="h-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0064B3"/>
+      <stop offset="50%" stop-color="#004B87"/>
+      <stop offset="100%" stop-color="#002D54"/>
+    </linearGradient>
+
+    <linearGradient id="h-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="50%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+
+    <linearGradient id="h-leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81C784"/>
+      <stop offset="100%" stop-color="#2E7D32"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Graphic Symbol (HAG + Globe) -->
+  <g transform="translate(-20, -15) scale(0.52)">
+    <!-- Globe Dotted Pattern -->
+    <g fill="#004B87" opacity="0.95">
+      <circle cx="95" cy="22" r="2.5"/>
+      <circle cx="108" cy="24" r="3.2"/>
+      <circle cx="120" cy="28" r="3.8"/>
+      <circle cx="82" cy="30" r="3"/>
+      <circle cx="70" cy="42" r="3.5"/>
+      <circle cx="60" cy="58" r="4"/>
+      <circle cx="54" cy="76" r="4.2"/>
+      <circle cx="52" cy="95" r="4.5"/>
+      <circle cx="55" cy="114" r="4.2"/>
+      <circle cx="62" cy="131" r="3.8"/>
+      <circle cx="74" cy="145" r="3.2"/>
+      <circle cx="88" cy="154" r="2.5"/>
+      
+      <circle cx="96" cy="40" r="3.5"/>
+      <circle cx="83" cy="52" r="4"/>
+      <circle cx="73" cy="70" r="4.5"/>
+      <circle cx="68" cy="92" r="4.8"/>
+      <circle cx="71" cy="112" r="4.5"/>
+      <circle cx="80" cy="130" r="4"/>
+      
+      <circle cx="108" cy="58" r="4"/>
+      <circle cx="96" cy="74" r="4.8"/>
+      <circle cx="88" cy="95" r="5"/>
+      <circle cx="92" cy="116" r="4.5"/>
+      
+      <circle cx="118" cy="76" r="4.5"/>
+      <circle cx="110" cy="96" r="5"/>
+    </g>
+
+    <!-- Letter H (Gold) -->
+    <path d="M 125 45 H 155 V 82 C 168 76 185 75 205 78 V 45 H 235 V 155 H 205 V 105 C 185 102 168 104 155 115 V 155 H 125 Z" fill="url(#h-gold)"/>
+
+    <!-- Letter A (Blue Waves & Peak) -->
+    <path d="M 245 155 C 275 145 295 110 322 45 H 345 C 330 85 320 120 300 155 H 245 Z" fill="url(#h-blue)"/>
+    <path d="M 322 45 L 395 155 C 360 155 330 135 300 130 C 270 125 240 145 190 155 C 250 140 280 100 322 45 Z" fill="url(#h-blue)"/>
+    <path d="M 280 118 C 305 100 330 102 355 125 C 335 112 310 110 280 118 Z" fill="#FFFFFF"/>
+
+    <!-- Letter G (Green with Leaf) -->
+    <g>
+      <path d="M 440 45 C 390 45 365 80 365 102 C 365 130 395 155 442 155 C 475 155 500 135 508 105 H 445 V 85 H 530 C 532 115 515 150 480 170 C 440 178 370 170 340 125 C 325 100 335 55 385 30 C 420 12 475 20 510 42 L 490 68 C 470 52 445 45 440 45 Z" fill="url(#h-green)"/>
+      <path d="M 425 112 C 455 82 510 65 525 60 C 520 78 500 120 455 125 C 435 127 420 120 425 112 Z" fill="url(#h-leaf)"/>
+      <path d="M 435 116 C 465 98 495 82 518 66" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Right Typography (Separated clearly with no overlap) -->
+  <g transform="translate(270, 0)">
+    <!-- Subtitle Line 1 -->
+    <text x="0" y="28" fill="#C59B27" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">
+      CÔNG TY CỔ PHẦN XUẤT NHẬP KHẨU
+    </text>
+
+    <!-- Company Name Line 2 -->
+    <text x="0" y="60" fill="#004B87" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="900" letter-spacing="0.8">
+      HUMAN AGRI GLOBAL
+    </text>
+
+    <!-- Slogan Line 3 -->
+    <g transform="translate(0, 86)">
+      <line x1="0" y1="-4" x2="25" y2="-4" stroke="#1B5E20" stroke-width="2" stroke-linecap="round"/>
+      <text x="32" y="0" fill="#1B5E20" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="800" letter-spacing="0.8">
+        KẾT NỐI GIÁ TRỊ – KIẾN TẠO TƯƠNG LAI
+      </text>
+      <line x1="318" y1="-4" x2="343" y2="-4" stroke="#1B5E20" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
