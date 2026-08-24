@@ -9,23 +9,23 @@ export const AboutStatement: React.FC = () => {
   const pillars = [
     {
       icon: Sprout,
-      title: 'Hợp tác xã nông dân',
-      desc: 'Liên kết trực tiếp 5,000+ hộ nông dân chuẩn hóa canh tác hữu cơ từ nguồn.',
+      title: t('home:pillars.sourcing.title', 'Thu mua nguồn hàng | Sourcing'),
+      desc: t('home:pillars.sourcing.desc', 'Mạng lưới thu mua linh hoạt từ các vùng nông nghiệp trọng điểm Đắk Lắk, Đà Lạt, ĐBSCL.'),
     },
     {
       icon: Cpu,
-      title: 'Công nghệ chế biến',
-      desc: 'Hệ thống sấy lạnh & phân loại quang học hạt tự động hóa chuẩn EU/US.',
+      title: t('home:pillars.processing.title', 'Chế biến | OEM Processing'),
+      desc: t('home:pillars.processing.desc', 'Kết nối mạng lưới nhà máy OEM đạt chuẩn xuất khẩu cho các dòng sấy & nông sản.'),
     },
     {
       icon: QrCode,
-      title: 'Truy xuất nguồn gốc 100%',
-      desc: 'Mỗi lô hàng xuất khẩu đều gắn mã QR định danh vùng trồng & nhật ký vật tư.',
+      title: t('home:pillars.qa.title', 'Đảm bảo chất lượng | QA'),
+      desc: t('home:pillars.qa.desc', 'Quản lý an toàn thực phẩm & chứng nhận FSSC 22000, FDA, HALAL, HACCP.'),
     },
     {
       icon: Leaf,
-      title: 'Phát triển bền vững',
-      desc: 'Giảm phát thải Carbon trong chuỗi vận tải nông nghiệp toàn cầu.',
+      title: t('home:pillars.trade.title', 'Kết nối thương mại | Global Trade'),
+      desc: t('home:pillars.trade.desc', 'Phát triển giải pháp cung ứng linh hoạt cho buyer và đối tác quốc tế.'),
     },
   ]
 

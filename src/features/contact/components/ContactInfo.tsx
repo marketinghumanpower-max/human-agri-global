@@ -22,7 +22,7 @@ export const ContactInfo = () => {
                 Trụ sở chính
               </span>
               <p className="text-[#172A1D] text-sm leading-relaxed font-semibold">
-                Tầng 15, Tòa nhà Agri Tower, 123 Đường Nông Nghiệp, Quận 1, TP. Hồ Chí Minh, Việt Nam
+                Số 17, Lô I37, Đường DE1, KCN Mỹ Phước 3, Phường Thới Hòa, TP. Hồ Chí Minh, Việt Nam
               </p>
             </div>
           </li>
@@ -37,16 +37,10 @@ export const ContactInfo = () => {
                 Email trao đổi B2B
               </span>
               <a
-                href="mailto:contact@agriglobal.vn"
+                href="mailto:thanhnguyen@humanagriglobal.com"
                 className="text-[#172A1D] font-bold hover:text-[#087750] transition-colors block text-sm truncate"
               >
-                contact@agriglobal.vn
-              </a>
-              <a
-                href="mailto:export@agriglobal.vn"
-                className="text-slate-500 font-medium hover:text-[#087750] transition-colors block text-xs mt-0.5 truncate"
-              >
-                export@agriglobal.vn (Bộ phận Xuất khẩu)
+                thanhnguyen@humanagriglobal.com
               </a>
             </div>
           </li>
@@ -58,19 +52,21 @@ export const ContactInfo = () => {
             </div>
             <div>
               <span className="text-[11px] font-bold text-[#B8860B] uppercase tracking-[0.05em] block mb-0.5">
-                Điện thoại hỗ trợ
+                Điện thoại &amp; Zalo hỗ trợ
               </span>
               <a
-                href="tel:+8419006868"
+                href="tel:0362533133"
                 className="text-[#172A1D] font-bold hover:text-[#087750] transition-colors block text-sm"
               >
-                +84 1900 6868 (Hotline 24/7)
+                0362 533 133 (Hana Thanh Nguyen)
               </a>
               <a
-                href="tel:+842838383838"
-                className="text-slate-500 font-medium hover:text-[#087750] transition-colors block text-xs mt-0.5"
+                href="https://zalo.me/0362533133"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#087750] font-medium hover:underline block text-xs mt-0.5"
               >
-                +84 28 3838 3838 (Văn phòng Điều hành)
+                Chat Zalo trực tiếp: 0362 533 133
               </a>
             </div>
           </li>

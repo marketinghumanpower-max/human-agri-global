@@ -4,6 +4,7 @@ import { AboutIntro } from './AboutIntro'
 import { VisionMission } from './VisionMission'
 import { CoreValues } from './CoreValues'
 import { CapabilitySection } from './CapabilitySection'
+import { CertificationsSection } from '../../homepage/components/CertificationsSection'
 
 export const AboutPage = () => {
   useEffect(() => {
@@ -17,6 +18,8 @@ export const AboutPage = () => {
       <VisionMission />
       <CoreValues />
       <CapabilitySection />
+      <CertificationsSection />
     </div>
   )
 }
+

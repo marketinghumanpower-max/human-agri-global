@@ -11,7 +11,7 @@ export const Footer = () => {
         {/* Brand & Info */}
         <div className="col-span-1 md:col-span-4 mb-8 md:mb-0">
           <Link className="mb-5 block hover:opacity-95 transition-opacity" to="/">
-            <img src="/logo.svg" alt="Human Agri Global Logo" className="h-28 md:h-32 w-auto object-contain bg-white p-3.5 rounded-2xl border border-white/10 shadow-md" />
+            <img src="/logo-official.png" alt="Human Agri Global Logo" className="h-40 md:h-48 w-auto object-contain bg-white p-3.5 rounded-2xl border border-white/10 shadow-xl" />
           </Link>
           <p className="text-[15px] text-slate-400 mb-8 max-w-xs leading-relaxed font-medium">
             {t('slogan')}
@@ -26,7 +26,7 @@ export const Footer = () => {
             </Link>
             <a
               className="w-10 h-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center hover:bg-[#2E7D32] hover:text-white transition-all shadow-sm"
-              href="mailto:contact@humanagri.com"
+              href="mailto:thanhnguyen@humanagriglobal.com"
               aria-label="Email"
             >
               <span className="material-symbols-outlined text-[20px]">mail</span>
@@ -44,6 +44,11 @@ export const Footer = () => {
               <Link className="text-[14px] font-medium text-slate-400 hover:text-[#2E7D32] transition-colors" to="/about">
                 {t('about')}
               </Link>
+            </li>
+            <li>
+              <a className="text-[14px] font-medium text-slate-400 hover:text-[#2E7D32] transition-colors" href="/#certifications">
+                Chứng nhận & Tuân thủ
+              </a>
             </li>
             <li>
               <Link className="text-[14px] font-medium text-slate-400 hover:text-[#2E7D32] transition-colors" to="/markets">
@@ -94,11 +99,11 @@ export const Footer = () => {
           </h4>
           <address className="not-italic text-[14px] text-slate-400 flex flex-col gap-2 font-medium">
             <span>{t('address')}</span>
-            <a className="hover:text-[#2E7D32] mt-2 transition-colors" href="mailto:contact@humanagri.com">
-              contact@humanagri.com
+            <a className="hover:text-[#2E7D32] mt-2 transition-colors" href="mailto:thanhnguyen@humanagriglobal.com">
+              thanhnguyen@humanagriglobal.com
             </a>
-            <a className="hover:text-[#2E7D32] transition-colors" href="tel:+84123456789">
-              +84 123 456 789
+            <a className="hover:text-[#2E7D32] transition-colors" href="tel:0362533133">
+              0362 533 133
             </a>
           </address>
         </div>

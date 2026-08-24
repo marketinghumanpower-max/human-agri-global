@@ -1,4 +1,6 @@
-export type ProductCategory = 'all' | 'freeze-dried' | 'soft-dried' | 'fruit-nuts'
+export type ProductCategory = 'all' | 'freeze-dried' | 'soft-dried' | 'yogurt' | 'cashew-nuts' | 'coffee'
+
+export type CertificationType = 'FSSC 22000 (SGS)' | 'ISO 22000' | 'HACCP' | 'FDA' | 'HALAL' | 'EUDR'
 
 export interface ProductSpec {
   color: string
@@ -12,6 +14,14 @@ export interface ProductNutrition {
   carbs: string
   vitaminC: string
   fiber: string
+}
+
+export interface OEMCapability {
+  moq?: string
+  processingTypes?: string[]
+  packagingOptions?: string[]
+  leadTime?: string
+  certifications?: CertificationType[]
 }
 
 export interface Product {
@@ -30,8 +40,10 @@ export interface Product {
   originDesc?: string
   originImage?: string
   overviewImage?: string
+  certifications?: CertificationType[]
   specs?: ProductSpec
   nutrition?: ProductNutrition
+  oemCapability?: OEMCapability
 }
 
 export interface CategoryFilterItem {
@@ -39,4 +51,5 @@ export interface CategoryFilterItem {
   labelKey: string
   fallbackLabel: string
 }
+
 

@@ -19,33 +19,42 @@ export const ProductCatalogue: React.FC = () => {
 
   const products = [
     {
-      id: 'soft-dried-mango',
+      id: 'soft-dried',
       catId: 'raw',
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCSDasWdmKldg297MUpTTRbN6V5UFlhAukhFdpVonZnRjga7Ava-hnEdfRbRS6SYgnl3t8KUCG-O7K34CMQvVJrTe2qi0glsZwk_vHKxHuBB4OMQ2BKkBXLg0pv0OAZmO0OAqhKHYMPC3z8DgJygE8wDe1_X8mF0DNTdNb9LvLoxWQiG-aVWr1-0sqhce48Q1Kna9hWAm5Ri439KpPHLoFnTuQ1ECSgTrDsgwe7HSIrY9eBSk_H3xRL',
-      tag: 'Trái cây sấy dẻo',
-      title: 'Xoài sấy dẻo',
-      desc: 'Tuyển chọn từ những trái xoài tươi ngon nhất, sấy dẻo giữ được màu vàng ươm và hương thơm ngọt ngào tự nhiên.',
+      img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=800&auto=format&fit=crop',
+      tag: t('home:catalogue.p1.tag', 'Trái cây sấy dẻo • Soft-Dried'),
+      title: t('home:catalogue.p1.title', '1. Trái cây sấy dẻo (Chuối, Xoài, Xoài muối ớt)'),
+      desc: t(
+        'home:catalogue.p1.desc',
+        'Kết cấu dẻo mềm, vị trái cây rõ, dễ tiếp cận người tiêu dùng. Phù hợp snack tiện lợi, retail pack, quà tặng, OEM và Private Label.'
+      ),
       badgeText: 'ISO 22000 · HACCP',
       badgeType: 'certification' as const,
     },
     {
-      id: 'durian-cashew',
-      catId: 'nuts',
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBkTzBloQ-5I3xMWfTDVpBI8rzunQynBDJb4icYDx7jFM1jNFcxhUwXWrlnJfyCE7o61S40fKr2nD6oTPW7StDL_0nlX6itBORfI_38ZYNzPukY0zky59RDBc8i5X-PMEZotsULt2tFw8JgdFcLaQ22cLSd7t0NpY5gYxga6OkuBypyIKc4TQq1qfy2OFWhKYrZALyo3aUVW1naNo3KlVY8z0YYmbX02knR4A1pQvqNPjYlfWU63io4',
-      tag: t('home:catalogue.p2.tag'),
-      title: t('home:catalogue.p2.title'),
-      desc: t('home:catalogue.p2.desc'),
-      badgeText: 'W240 · W320 Premium',
+      id: 'freeze-dried',
+      catId: 'raw',
+      img: 'https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2?q=80&w=800&auto=format&fit=crop',
+      tag: t('home:catalogue.p2.tag', 'Trái cây sấy thăng hoa • Freeze-Dried'),
+      title: t('home:catalogue.p2.title', '2. Trái cây sấy thăng hoa (Mít, Sầu riêng, Thanh long, Xoài)'),
+      desc: t(
+        'home:catalogue.p2.desc',
+        'Giòn nhẹ, giữ màu sắc tự nhiên, tạo cảm giác premium trên kệ xuất khẩu và quà tặng cao cấp.'
+      ),
+      badgeText: 'Freeze-Dried Premium',
       badgeType: 'grade' as const,
     },
     {
-      id: 'soft-dried-passion-fruit',
-      catId: 'spices',
-      img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAxGJOlO5R5YC6Rtm_nkFuZI-2ivveUHCS3XRl_fvrQ_cvB9G93uAVurR7jGe99yB_Abqr2dcJOjhZSiQc42CJUuDrLEYyyRWaBdtU8nIvGv00Y8ekRR6Q1WdgcO489MrUxShRnJCHpOF-hEXU58rRYZnEwJ9mpMrJPmjrU8GrkIxODo4694UeXwUPPi58fvcfZixcW0HtZoe4jnpWaGlFcxFnml6oeF0Lc3gOw6Tp2JVLpXtt8blnt',
-      tag: t('home:catalogue.p3.tag'),
-      title: t('home:catalogue.p3.title'),
-      desc: t('home:catalogue.p3.desc'),
-      badgeText: 'High Essential Oil',
+      id: 'yogurt-bites',
+      catId: 'nuts',
+      img: 'https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop',
+      tag: t('home:catalogue.p3.tag', 'Sữa chua sấy 4 vị • Yogurt Bites'),
+      title: t('home:catalogue.p3.title', '3. Sữa chua sấy theo vị (Thanh long, Việt quất, Xoài, Đào)'),
+      desc: t(
+        'home:catalogue.p3.desc',
+        'Snack giá trị gia tăng với 4 vị đa dạng, giúp mở rộng danh mục OEM / Private Label xuất khẩu.'
+      ),
+      badgeText: '4 Flavors Pack',
       badgeType: 'specification' as const,
     },
   ]
