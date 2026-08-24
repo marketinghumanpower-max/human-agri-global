@@ -8,7 +8,7 @@ export const ContactMap = () => {
       <div className="w-full h-[420px] sm:h-[480px] relative z-0">
         <iframe
           title="Vị trí trụ sở Human Agri Global"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.460232421503!2d106.7028124!3d10.7760194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f4625d970e7%3A0x6b9d885a069d2d0!2zUXXhuq1uIDEsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1700000000000!5m2!1svi!2s"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.2891963491295!2d106.6022839!3d11.0917246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3174cdbc2b012345%3A0x6b9d885a069d2d0!2zS0NOIE3hu7kgUGjGsOG7m2MgMywgVGjhu5tpIEjDsmEsIEIgbmjDsyBExrDGoW5n!5e0!3m2!1svi!2s!4v1700000000000!5m2!1svi!2s"
           width="100%"
           height="100%"
           style={{ border: 0, filter: 'contrast(1.02) saturate(0.95)' }}
@@ -33,10 +33,10 @@ export const ContactMap = () => {
         </div>
         <h3 className="text-lg font-serif font-bold text-[#172A1D] mb-1">Human Agri Global</h3>
         <p className="text-xs text-slate-600 mb-4 leading-relaxed font-medium">
-          Trung tâm điều hành chuỗi cung ứng nông sản xuất khẩu toàn cầu tại TP. Hồ Chí Minh.
+          Số 17, Lô I37, Đường DE1, KCN Mỹ Phước 3, Phường Thới Hòa, TP. Hồ Chí Minh, Việt Nam
         </p>
         <a
-          href="https://maps.google.com/?q=Qu%E1%BA%ADn+1,+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh"
+          href="https://www.google.com/maps/search/?api=1&query=S%E1%BB%91+17,+L%C3%B4+I37,+%C4%90%C6%B0%E1%BB%9Dng+DE1,+KCN+M%E1%BB%B9+Ph%C6%B0%E1%BB%9Bc+3,+Ph%C6%B0%E1%BB%9Dng+Th%E1%BB%9Bi+H%C3%B2a"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center space-x-2 text-[#087750] font-bold text-xs hover:text-[#065e3f] transition-colors group"

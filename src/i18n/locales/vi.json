@@ -15,146 +15,236 @@
     "viewAllCategories": "Xem tất cả danh mục",
     "exploreCapabilities": "Khám phá năng lực",
     "qualityVerified": "Chất lượng kiểm chứng",
-    "qualityStandard": "Quy trình đạt chuẩn ISO 22000 & HACCP.",
+    "qualityStandard": "Hệ thống an toàn thực phẩm FSSC 22000 / ISO 22000, đăng ký cơ sở FDA, chứng nhận HALAL & HACCP.",
     "company": "Công ty",
     "links": "Liên kết",
     "office": "Văn phòng",
     "privacyPolicy": "Chính sách bảo mật",
     "termsOfUse": "Điều khoản sử dụng",
-    "address": "TP. Hồ Chí Minh, Việt Nam",
-    "slogan": "Kết nối giá trị – Kiến tạo tương lai",
+    "address": "Số 17, Lô I37, Đường DE1, KCN Mỹ Phước 3, Phường Thới Hòa, TP. Hồ Chí Minh, Việt Nam",
+    "phone": "0362 533 133",
+    "email": "thanhnguyen@humanagriglobal.com",
+    "slogan": "Kết nối lợi thế nông nghiệp Việt Nam với cơ hội tăng trưởng toàn cầu.",
     "globalStandard": "Global Standard",
     "copyright": "All rights reserved."
   },
   "home": {
     "badge": "Human Agri Global",
-    "heroTitle": "Nông sản Việt, kết nối thị trường toàn cầu.",
-    "heroDesc": "Nền tảng xuất khẩu nông sản B2B hàng đầu, kết nối nguồn cung nguyên liệu bền vững với các đối tác toàn cầu thông qua chuỗi cung ứng minh bạch và đạt chuẩn quốc tế.",
+    "heroTitle": "Từ nông trại Việt Nam đến thị trường toàn cầu.",
+    "heroDesc": "Doanh nghiệp định hướng thu mua, chế biến và xuất khẩu nông sản Việt Nam. Kết hợp mạng lưới thu mua vùng nguyên liệu trọng điểm với các đối tác OEM đạt chuẩn cho khách hàng B2B toàn cầu.",
+    "motto": "HÃY CÙNG ĐƯA NÔNG SẢN VIỆT NAM RA THẾ GIỚI",
     "trust": {
-      "marketsCount": "12+",
-      "marketsLabel": "Thị trường xuất khẩu",
-      "productsCount": "45+",
-      "productsLabel": "Danh mục sản phẩm",
-      "partnersCount": "B2B",
-      "partnersLabel": "Đối tác chiến lược",
-      "qualityCount": "Global",
-      "qualityLabel": "Tiêu chuẩn chất lượng"
+      "marketsCount": "Global",
+      "marketsLabel": "Thị trường trọng tâm (Mỹ, Trung Quốc, Nhật Bản)",
+      "productsCount": "3+",
+      "productsLabel": "Nhóm sấy chủ lực & Cà phê/Hạt điều",
+      "partnersCount": "OEM",
+      "partnersLabel": "Mạng lưới chế biến đạt chuẩn",
+      "qualityCount": "FSSC/FDA",
+      "qualityLabel": "Chứng nhận & Tuân thủ quốc tế"
     },
     "about": {
-      "title": "Từ vùng nguyên liệu Việt Nam đến chuỗi cung ứng toàn cầu.",
-      "desc": "Chúng tôi thiết lập các tiêu chuẩn khắt khe nhất trong việc tuyển chọn và phân phối nông sản. Bằng việc ứng dụng công nghệ quản lý chuỗi cung ứng tiên tiến, Human Agri Global cam kết mang lại sự minh bạch, chất lượng đồng đều và khả năng truy xuất nguồn gốc tuyệt đối cho mọi lô hàng."
+      "title": "Mô hình vận hành linh hoạt – Kết nối nguồn cung & Chế biến OEM.",
+      "desc": "Human Agri Global phát triển mô hình kinh doanh linh hoạt, kết hợp mạng lưới thu mua nội địa tại các vùng nguyên liệu chiến lược với nhà máy đối tác OEM đạt chuẩn quốc tế để cung cấp cà phê, trái cây tươi, trái cây sấy và hạt điều xuất khẩu."
     },
-    "catalogue": {
-      "badge": "Danh mục",
-      "title": "Sản phẩm xuất khẩu",
-      "p1": {
-        "tag": "Nông sản thô",
-        "title": "Cà phê nhân xanh",
-        "desc": "Robusta & Arabica tiêu chuẩn xuất khẩu EU/US."
+    "pillars": {
+      "sourcing": {
+        "title": "Thu mua nguồn hàng | Sourcing",
+        "desc": "Mạng lưới thu mua linh hoạt tại các vùng nông nghiệp trọng điểm Việt Nam."
       },
-      "p2": {
-        "tag": "Hạt dinh dưỡng",
-        "title": "Hạt điều nhân cao cấp",
-        "desc": "Phân loại W240, W320, đạt chuẩn vệ sinh an toàn thực phẩm quốc tế."
+      "processing": {
+        "title": "Chế biến | OEM Processing",
+        "desc": "Kết nối đối tác OEM đạt chuẩn cho sản phẩm xuất khẩu chất lượng cao."
       },
-      "p3": {
-        "tag": "Gia vị & Thảo mộc",
-        "title": "Tiêu đen & Quế hồi",
-        "desc": "Nguồn gốc tự nhiên, hàm lượng tinh dầu cao, chế biến khép kín."
+      "qa": {
+        "title": "Đảm bảo chất lượng | QA",
+        "desc": "Quản lý tiêu chuẩn, chứng nhận và hồ sơ tài liệu theo yêu cầu từng thị trường."
+      },
+      "trade": {
+        "title": "Kết nối thương mại | Global Trade",
+        "desc": "Phát triển giải pháp cung ứng cho buyer, nhà phân phối và đối tác quốc tế."
+      }
+    },
+    "regions": {
+      "badge": "Vùng nguyên liệu",
+      "title": "Vùng nguyên liệu chiến lược tại Việt Nam",
+      "daklak": {
+        "title": "Đắk Lắk",
+        "desc": "Cà phê Robusta & Arabica chất lượng cao."
+      },
+      "dalat": {
+        "title": "Đà Lạt - Tây Nguyên",
+        "desc": "Cà phê và nông sản vùng cao đặc trưng."
+      },
+      "mekong": {
+        "title": "Đồng bằng sông Cửu Long",
+        "desc": "Xoài, Bưởi, Sầu riêng nguồn tươi & chế biến."
+      },
+      "principlesTitle": "Nguyên tắc phát triển nguồn hàng",
+      "p1": "Đa nguồn cung linh hoạt",
+      "p2": "Lập kế hoạch mùa vụ",
+      "p3": "Tuyển chọn theo yêu cầu buyer",
+      "p4": "Kiểm soát đầu vào",
+      "p5": "Phù hợp sản phẩm - thị trường",
+      "p6": "Sẵn sàng mở rộng quy mô"
+    },
+    "driedProducts": {
+      "badge": "3 Nhóm sấy chủ lực",
+      "title": "Ba nhóm sản phẩm sấy chủ lực cho B2B & Retail",
+      "softDried": {
+        "title": "1. Sấy dẻo | Soft-Dried Fruit",
+        "desc": "Kết cấu dẻo mềm, vị trái cây rõ, dễ tiếp cận người tiêu dùng. Phù hợp snack tiện lợi, retail pack, quà tặng, OEM và Private Label.",
+        "products": "Chuối, Xoài, Xoài muối ớt",
+        "keywords": "Retail-Friendly • Familiar Texture • Flexible Flavor"
+      },
+      "freezeDried": {
+        "title": "2. Sấy thăng hoa | Freeze-Dried Fruit",
+        "desc": "Giòn nhẹ, hình ảnh sản phẩm nổi bật, tạo cảm giác premium trên kệ. Phù hợp snack xuất khẩu, quà tặng và retail độ khác biệt cao.",
+        "products": "Mít, Sầu riêng, Thanh long, Xoài",
+        "keywords": "Premium Format • Light & Crisp • Strong Shelf Appeal"
+      },
+      "yogurtDried": {
+        "title": "3. Sữa chua sấy theo vị | Flavored Freeze-Dried Yogurt",
+        "desc": "Snack giá trị gia tăng với màu sắc và hương vị đa dạng (4 vị), giúp buyer mở rộng danh mục và tạo bộ sản phẩm theo mùa.",
+        "products": "Thanh long, Việt quất, Xoài, Đào",
+        "keywords": "4 Flavors • Portfolio Extension • OEM / Private Label"
+      }
+    },
+    "markets": {
+      "badge": "Thị trường trọng tâm",
+      "title": "Định hướng thị trường & Sản phẩm trọng tâm",
+      "usa": {
+        "country": "Mỹ (USA)",
+        "items": "Cà phê (nhân, rang, xay) & Xoài (tươi, sấy dẻo, freeze-dried)"
+      },
+      "china": {
+        "country": "Trung Quốc (China)",
+        "items": "Sầu riêng (tươi, đông lạnh, freeze-dried) & Bưởi (tươi & chế biến)"
+      },
+      "japan": {
+        "country": "Nhật Bản (Japan)",
+        "items": "Cà phê (nhân, rang, xay) — Yêu cầu cao về tính ổn định & hồ sơ chất lượng"
+      },
+      "expansion": {
+        "country": "Thị trường mở rộng tiếp theo",
+        "items": "Cà phê, Trái cây sấy, Hạt điều, Trái cây tươi"
       }
     },
     "supplyChain": {
-      "badge": "Vận hành",
-      "title": "Chuỗi cung ứng tích hợp.",
+      "badge": "Mô hình 6 bước",
+      "title": "Chuỗi cung ứng & Mô hình hoạt động",
       "step1": {
         "num": "01",
-        "title": "Vùng nguyên liệu",
-        "desc": "Hợp tác trực tiếp với các hợp tác xã, đảm bảo tiêu chuẩn canh tác bền vững từ gốc."
+        "title": "Nguồn hàng",
+        "desc": "Thu mua linh hoạt tại các vùng nguyên liệu trọng điểm."
       },
       "step2": {
         "num": "02",
-        "title": "Thu hoạch & Sơ chế",
-        "desc": "Ứng dụng công nghệ xử lý sau thu hoạch hiện đại để bảo toàn dưỡng chất và hình thức."
+        "title": "Chọn lọc",
+        "desc": "Chọn đúng sản phẩm theo mùa vụ và tiêu chuẩn buyer."
       },
       "step3": {
         "num": "03",
-        "title": "Kiểm định chất lượng",
-        "desc": "Kiểm tra độc lập qua các phòng lab uy tín trước khi đóng gói xuất khẩu."
+        "title": "Chế biến OEM",
+        "desc": "Kết nối đối tác OEM đạt chuẩn cho sản phẩm xuất khẩu."
       },
       "step4": {
         "num": "04",
-        "title": "Logistics toàn cầu",
-        "desc": "Tối ưu hóa hành trình vận chuyển đường biển/hàng không, đảm bảo thời gian giao hàng."
+        "title": "Kiểm soát CL",
+        "desc": "Kiểm soát đầu vào, hồ sơ và tiêu chuẩn chất lượng nghiêm ngặt."
+      },
+      "step5": {
+        "num": "05",
+        "title": "Đóng gói",
+        "desc": "Đa dạng mô hình: OEM, Private Label, Bulk, Retail pack."
+      },
+      "step6": {
+        "num": "06",
+        "title": "Xuất khẩu",
+        "desc": "Chuẩn bị giao hàng quốc tế và kết nối buyer toàn cầu."
       }
+    },
+    "capabilities": {
+      "badge": "Năng lực chế biến",
+      "title": "Mạng lưới sản xuất OEM & Năng lực đáp ứng",
+      "processes": "Rửa • Gọt • Cắt thái • Sấy dẻo • Hút ẩm • Sấy thăng hoa • Đóng gói",
+      "c1": "Linh hoạt theo quy cách và tiêu chuẩn riêng của khách hàng",
+      "c2": "Phù hợp chương trình phát triển OEM / Private Label B2B",
+      "c3": "Đáp ứng đa dạng định dạng đóng gói (Bulk, Pouch, Hũ PET, Retail)",
+      "c4": "Kiểm soát quy trình hướng đến tiêu chuẩn xuất khẩu khắt khe"
+    },
+    "certifications": {
+      "badge": "Chứng nhận & Tuân thủ",
+      "title": "Hệ thống tiêu chuẩn an toàn thực phẩm & Hồ sơ minh bạch",
+      "intro": "Thương mại nông sản quốc tế đòi hỏi quy trình sản xuất chặt chẽ, đảm bảo an toàn thực phẩm, hệ thống hồ sơ tài liệu đầy đủ và phạm vi chứng nhận minh bạch.",
+      "items": [
+        { "name": "FSSC / ISO 22000", "desc": "Hệ thống quản lý an toàn thực phẩm" },
+        { "name": "FDA Registered", "desc": "Cơ sở đăng ký FDA xuất khẩu Mỹ" },
+        { "name": "HALAL Certified", "desc": "Phù hợp cho thị trường Halal" },
+        { "name": "HACCP Available", "desc": "Phân tích mối nguy & kiểm soát điểm tới hạn" }
+      ],
+      "disclaimer": "Các chứng nhận được áp dụng và xác nhận theo từng sản phẩm, cơ sở sản xuất và phạm vi chứng nhận cụ thể."
+    },
+    "trade": {
+      "badge": "Kết nối quốc tế",
+      "title": "Tin tức & Kết nối thương mại quốc tế",
+      "message": "Human Agri Global định hướng trở thành cầu nối đáng tin cậy giữa nông sản Việt Nam và cơ hội kinh doanh quốc tế.",
+      "t1": "Tham gia các triển lãm thương mại & chương trình business matching",
+      "t2": "Ký kết MOU và phát triển quan hệ hợp tác chiến lược dài hạn",
+      "t3": "Thích ứng và tùy chỉnh sản phẩm theo quy chuẩn kỹ thuật từng thị trường"
+    },
+    "reasons": {
+      "badge": "Vì sao chọn chúng tôi",
+      "title": "6 Lý do chọn Human Agri Global",
+      "r1": { "title": "Nguồn gốc Việt Nam", "desc": "Khai thác thế mạnh nông nghiệp đặc trưng từ các vùng nguyên liệu hàng đầu." },
+      "r2": { "title": "Định hướng theo thị trường", "desc": "Nghiên cứu thị trường và đáp ứng chính xác tiêu chuẩn kỹ thuật buyer." },
+      "r3": { "title": "Nguồn hàng linh hoạt", "desc": "Tối ưu hóa nguồn cung đa vùng, đảm bảo ổn định theo mùa vụ." },
+      "r4": { "title": "Mạng lưới OEM đạt chuẩn", "desc": "Hợp tác nhà máy chế biến có đầy đủ chứng nhận xuất khẩu." },
+      "r5": { "title": "Đa mô hình hợp tác", "desc": "Phục vụ linh hoạt: Bulk B2B, OEM, Private Label, Retail Pack." },
+      "r6": { "title": "Giá trị Mid-to-Premium", "desc": "Cung cấp giải pháp nông sản chất lượng cao với chi phí tối ưu." }
     }
   },
   "aboutPage": {
     "badge": "VỀ CHÚNG TÔI",
     "title": "Về Human Agri Global",
-    "heroSubtitle": "Kết nối giá trị nông nghiệp Việt với thị trường toàn cầu.",
+    "heroSubtitle": "Kết nối lợi thế nông nghiệp Việt Nam với cơ hội tăng trưởng toàn cầu.",
     "intro": {
-      "title": "Khởi nguồn từ lòng tôn kính đất mẹ",
-      "p1": "Chúng tôi bắt đầu hành trình của mình với một niềm tin đơn giản nhưng mãnh liệt: nông nghiệp không chỉ là khai thác, mà là sự đồng hành và nuôi dưỡng. Từ những mảnh đất cằn cỗi, chúng tôi tìm thấy sự sống.",
-      "p2": "Sự trân trọng những giá trị cốt lõi của tự nhiên đã dẫn dắt Human Agri Global từng bước trở thành cầu nối mang tinh hoa nông nghiệp vươn ra thế giới, đồng thời mang lại giá trị bền vững cho những người nông dân thầm lặng."
+      "title": "Cầu nối đáng tin cậy cho nông sản Việt",
+      "p1": "Human Agri Global là doanh nghiệp định hướng thu mua, chế biến và xuất khẩu nông sản Việt Nam cho thị trường quốc tế. Công ty phát triển theo mô hình linh hoạt, kết hợp mạng lưới thu mua trong nước với các đối tác OEM đạt chuẩn để cung cấp cà phê, trái cây tươi, trái cây sấy và hạt điều cho khách hàng B2B.",
+      "p2": "Chúng tôi không ngừng nâng cao tiêu chuẩn an toàn thực phẩm, hồ sơ pháp lý và tính minh bạch chuỗi cung ứng nhằm hiện thực hóa sứ mệnh mang nông sản Việt Nam conquering các thị trường trọng điểm toàn cầu."
     },
     "visionMission": {
       "visionNum": "01",
       "visionBadge": "Tầm nhìn",
-      "visionTitle": "Trở thành biểu tượng của nông nghiệp bền vững",
-      "visionDesc": "Định hình một hệ sinh thái nông nghiệp toàn cầu nơi sự phát triển kinh tế song hành cùng việc bảo vệ môi trường tự nhiên, mang lại sự thịnh vượng lâu dài cho cộng đồng.",
+      "visionTitle": "Trở thành cầu nối thương mại nông sản hàng đầu",
+      "visionDesc": "Xây dựng vị thế cầu nối nông sản đáng tin cậy giữa các vùng trồng Việt Nam với các nhà nhập khẩu và phân phối quốc tế.",
       "missionNum": "02",
       "missionBadge": "Sứ mệnh",
-      "missionTitle": "Nâng tầm giá trị nông sản bản địa",
-      "missionDesc": "Ứng dụng tri thức hiện đại vào canh tác truyền thống, kết nối trực tiếp nguồn nguyên liệu tinh khiết với thị trường toàn cầu, đảm bảo tính minh bạch và công bằng."
+      "missionTitle": "Nâng giá trị nông sản Việt ra thế giới",
+      "missionDesc": "Tối ưu hóa lợi thế chuỗi cung ứng, chuẩn hóa tiêu chuẩn chất lượng và mang các dòng nông sản giá trị cao đến mọi thị trường mục tiêu."
     },
     "coreValues": {
-      "badge": "CỐT LÕI",
-      "title": "Giá trị cốt lõi",
-      "v1": {
-        "num": "01",
-        "title": "Con người",
-        "desc": "Đặt con người làm trung tâm của mọi hoạt động. Tôn trọng người nông dân, nâng niu sức khỏe người tiêu dùng và trân trọng đối tác."
-      },
-      "v2": {
-        "num": "02",
-        "title": "Nông nghiệp",
-        "desc": "Canh tác hài hòa với thiên nhiên. Từ chối đánh đổi môi trường lấy lợi ích ngắn hạn. Mỗi vụ mùa là một lời tri ân gửi đến đất mẹ."
-      },
-      "v3": {
-        "num": "03",
-        "title": "Toàn cầu",
-        "desc": "Tư duy vươn xa, tiêu chuẩn quốc tế. Mang những tinh hoa bản địa chinh phục những thị trường khắt khe nhất thế giới bằng chất lượng tuyệt đối."
-      },
-      "v4": {
-        "num": "04",
-        "title": "Minh bạch",
-        "desc": "Rõ ràng trong từng quy trình, cam kết chất lượng tuyệt đối từ nông trại đến bàn ăn, xây dựng niềm tin vững chắc với mọi đối tác."
-      }
+      "badge": "GIÁ TRỊ CỐT LÕI",
+      "title": "6 Lý do chọn Human Agri Global",
+      "v1": { "num": "01", "title": "Nguồn gốc Việt Nam", "desc": "Nguồn nông sản nguyên bản từ các vùng nguyên liệu trọng điểm Đắk Lắk, Đà Lạt, ĐBSCL." },
+      "v2": { "num": "02", "title": "Định hướng thị trường", "desc": "Tập trung đáp ứng đúng tiêu chuẩn và hồ sơ chất lượng của từng thị trường mục tiêu." },
+      "v3": { "num": "03", "title": "Nguồn hàng linh hoạt", "desc": "Thu mua đa vùng, lập kế hoạch mùa vụ đảm bảo nguồn cung ổn định dài hạn." },
+      "v4": { "num": "04", "title": "OEM Đạt chuẩn", "desc": "Mạng lưới nhà máy đối tác sở hữu các chứng nhận FSSC 22000, FDA, HALAL, HACCP." },
+      "v5": { "num": "05", "title": "Đa mô hình hợp tác", "desc": "Sẵn sàng các phương thức Bulk supply, OEM, Private Label và Retail pack." },
+      "v6": { "num": "06", "title": "Giá trị Mid-Premium", "desc": "Mang lại sự cân bằng giữa chất lượng cao cấp và hiệu quả thương mại cho buyer." }
     },
     "capabilities": {
-      "badge": "NĂNG LỰC",
-      "title": "Nền tảng vững chắc cho sự phát triển.",
-      "c1": {
-        "title": "Nguồn nguyên liệu",
-        "desc": "Vùng trồng chuẩn hóa, đảm bảo sản lượng ổn định và chất lượng đồng đều."
-      },
-      "c2": {
-        "title": "Kiểm soát chất lượng",
-        "desc": "Hệ thống quản lý chất lượng nghiêm ngặt đạt các tiêu chuẩn quốc tế khắt khe nhất."
-      },
-      "c3": {
-        "title": "Chuỗi cung ứng",
-        "desc": "Logistics tối ưu, kho bãi hiện đại, đảm bảo hàng hóa lưu thông nhanh chóng và an toàn."
-      },
-      "c4": {
-        "title": "Kết nối thị trường",
-        "desc": "Mạng lưới đối tác rộng lớn, am hiểu sâu sắc nhu cầu đa dạng của từng thị trường quốc tế."
-      }
+      "badge": "NĂNG LỰC CHẾ BIẾN",
+      "title": "Năng lực mạng lưới OEM & Quy trình khép kín",
+      "c1": { "title": "Xử lý nguyên liệu", "desc": "Rửa sạch, gọt vỏ, cắt thái theo đúng quy cách kỹ thuật buyer yêu cầu." },
+      "c2": { "title": "Công nghệ sấy tiên tiến", "desc": "Chế biến sấy dẻo giữ trọn vị tự nhiên & sấy thăng hoa giòn nhẹ cao cấp." },
+      "c3": { "title": "Kiểm soát an toàn thực phẩm", "desc": "Kiểm soát độ ẩm, vi sinh và hồ sơ kiểm định theo tiêu chuẩn ISO/FSSC/FDA." },
+      "c4": { "title": "Đóng gói & Hút ẩm", "desc": "Đóng gói hút chân không, túi nhôm, hũ PET Private Label và đóng thùng xuất khẩu." }
     }
   },
   "productsPage": {
     "title": "Sản phẩm",
-    "lead": "Danh mục nông sản Việt Nam dành cho thị trường trong nước và quốc tế. Khám phá sự kết hợp hoàn hảo giữa kỹ thuật chế biến hiện đại và nguồn nguyên liệu tự nhiên cao cấp.",
+    "lead": "Danh mục nông sản Việt Nam xuất khẩu dành cho thị trường B2B quốc tế. Tập trung vào 3 nhóm sấy chủ lực (Sấy dẻo, Sấy thăng hoa, Sữa chua sấy) cùng giải pháp Cà phê & Hạt điều.",
     "searchPlaceholder": "Tìm kiếm sản phẩm...",
     "viewDetails": "Xem chi tiết",
     "loadMore": "Tải thêm sản phẩm",
@@ -163,12 +253,14 @@
       "all": "Tất cả",
       "freezeDried": "Sấy thăng hoa",
       "softDried": "Sấy dẻo",
-      "fruitNuts": "Trái cây & hạt"
+      "yogurt": "Sữa chua sấy theo vị",
+      "cashewNuts": "Hạt điều",
+      "coffee": "Cà phê"
     },
     "cta": {
-      "title": "Bạn đang tìm sản phẩm phù hợp?",
-      "desc": "Trao đổi cùng Human Agri Global về nhu cầu sản phẩm, nguồn cung và cơ hội hợp tác.",
-      "button": "Liên hệ với chúng tôi"
+      "title": "Bạn đang tìm kiếm giải pháp OEM / Private Label?",
+      "desc": "Trao đổi cùng đội ngũ Human Agri Global về quy cách sản phẩm, mùa vụ và phương án đóng gói xuất khẩu.",
+      "button": "Liên hệ báo giá B2B"
     },
     "detail": {
       "breadcrumbHome": "Trang chủ",

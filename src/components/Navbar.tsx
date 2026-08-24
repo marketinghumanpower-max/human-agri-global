@@ -28,7 +28,7 @@ export const Navbar = () => {
           to="/"
           className="flex items-center gap-3 hover:opacity-95 transition-opacity"
         >
-          <img src="/logo-mark.svg" alt="Human Agri Global Logo" className="h-10 md:h-12 w-auto object-contain" />
+          <img src="/logo-mark-header.png" alt="Human Agri Global Logo" className="h-12 md:h-14 w-auto object-contain max-h-[58px]" />
         </Link>
 
         {/* Desktop Links */}

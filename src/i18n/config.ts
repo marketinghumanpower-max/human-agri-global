@@ -7,14 +7,8 @@ import enTranslation from './locales/en.json'
 export const defaultNS = 'common'
 
 export const resources = {
-  vi: {
-    common: viTranslation.common,
-    home: viTranslation.home,
-  },
-  en: {
-    common: enTranslation.common,
-    home: enTranslation.home,
-  },
+  vi: viTranslation,
+  en: enTranslation,
 } as const
 
 i18n

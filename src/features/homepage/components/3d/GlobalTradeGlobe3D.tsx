@@ -12,12 +12,12 @@ interface Hub {
 }
 
 const HUBS: Hub[] = [
-  { id: 'vn', name: 'Việt Nam (Nguồn cung gốc)', lat: 14.0583, lng: 108.2772, color: '#4ade80', status: 'Xuất phát chính', volume: '100% Thu hoạch & Sơ chế' },
-  { id: 'jp', name: 'Nhật Bản (Nihon Market)', lat: 35.6762, lng: 139.6503, color: '#60a5fa', status: 'Đang hoạt động', volume: '4,500 Tấn / năm' },
-  { id: 'us', name: 'Mỹ (Bắc Mỹ)', lat: 36.7783, lng: -119.4179, color: '#fbbf24', status: 'Đang hoạt động', volume: '6,200 Tấn / năm' },
-  { id: 'eu', name: 'Châu Âu (EU Ports)', lat: 51.9244, lng: 4.4777, color: '#a78bfa', status: 'Đang hoạt động', volume: '3,800 Tấn / năm' },
-  { id: 'me', name: 'Trung Đông (UAE)', lat: 25.2048, lng: 55.2708, color: '#f472b6', status: 'Đang hoạt động', volume: '2,900 Tấn / năm' },
-  { id: 'sg', name: 'Đông Nam Á (Singapore Hub)', lat: 1.3521, lng: 103.8198, color: '#38bdf8', status: 'Trung chuyển', volume: '5,100 Tấn / năm' }
+  { id: 'vn', name: 'Việt Nam (Nguồn cung gốc)', lat: 14.0583, lng: 108.2772, color: '#4ade80', status: 'Xuất phát chính', volume: '100% Đắk Lắk, Đà Lạt & ĐBSCL' },
+  { id: 'us', name: 'Mỹ (USA)', lat: 36.7783, lng: -119.4179, color: '#fbbf24', status: 'Thị trường trọng tâm', volume: 'Cà phê (nhân/rang/xay) & Xoài (tươi/sấy)' },
+  { id: 'cn', name: 'Trung Quốc (China)', lat: 35.8617, lng: 104.1954, color: '#ef4444', status: 'Thị trường trọng tâm', volume: 'Sầu riêng (tươi/đông lạnh/freeze-dried) & Bưởi' },
+  { id: 'jp', name: 'Nhật Bản (Japan)', lat: 35.6762, lng: 139.6503, color: '#60a5fa', status: 'Hồ sơ chất lượng cao', volume: 'Cà phê (nhân/rang/xay) & Tính ổn định' },
+  { id: 'eu', name: 'Châu Âu (EU Ports)', lat: 51.9244, lng: 4.4777, color: '#a78bfa', status: 'Mở rộng tiếp theo', volume: 'Cà phê & Trái cây sấy dẻo/Freeze-dried' },
+  { id: 'me', name: 'Trung Đông (UAE)', lat: 25.2048, lng: 55.2708, color: '#f472b6', status: 'Mở rộng tiếp theo', volume: 'Hạt điều, Cà phê & Trái cây sấy' },
 ]
 
 function latLngToVector3(lat: number, lng: number, radius: number): THREE.Vector3 {

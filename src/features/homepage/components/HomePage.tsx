@@ -3,6 +3,7 @@ import { TrustStrip } from './TrustStrip'
 import { AboutStatement } from './AboutStatement'
 import { ProductCatalogue } from './ProductCatalogue'
 import { GlobalNetworkSection } from './GlobalNetworkSection'
+import { CertificationsSection } from './CertificationsSection'
 import { SupplyChainSection } from './SupplyChainSection'
 
 export const HomePage = () => {
@@ -13,7 +14,9 @@ export const HomePage = () => {
       <AboutStatement />
       <ProductCatalogue />
       <GlobalNetworkSection />
+      <CertificationsSection />
       <SupplyChainSection />
     </>
   )
 }
+
